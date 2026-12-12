@@ -1,9 +1,10 @@
-import '../practice-room.css'
+
+import styles from './PianoScalesPuzzle.module.css';
 
 function PianoScalesPuzzle() {
   return (
-    <div className="piano-scales-puzzle">
-        _ _ E F _ _ B C
+    <div className={styles.pianoScalesPuzzle}>
+      _ _ E F _ _ B C
     </div>
   );
 }

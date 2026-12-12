@@ -4,7 +4,7 @@ import img from '../../assets/practice-room.webp';
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle';
 import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle';
 import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle';
-import './practice-room.css';
+import styles from './practice-room.module.css';
 
 function PracticeRoom() {
   const [activeModal, setActiveModal] = useState(null);
@@ -23,8 +23,8 @@ function PracticeRoom() {
   };
 
   return (
-    <div className="practice-room">
-      <div className="room-container">
+    <div className={styles.practiceRoom}>
+      <div className={styles.roomContainer}>
         <img
           src={img}
           alt="Practice Room"
@@ -33,7 +33,7 @@ function PracticeRoom() {
 
         <button
           type="button"
-          className="clickable-object keyboard-hotspot"
+          className={`${styles.clickableObject} ${styles.keyboardHotspot}`}
           onClick={() => setActiveModal('piano')}
           title="Click the piano keys"
           aria-label="Open piano scales puzzle"
@@ -41,7 +41,7 @@ function PracticeRoom() {
 
         <button
           type="button"
-          className="clickable-object sheet-music-hotspot"
+          className={`${styles.clickableObject} ${styles.sheetMusicHotspot}`}
           onClick={() => setActiveModal('sheet-music')}
           title="Click the sheet music"
           aria-label="Open key signature puzzle"
@@ -49,7 +49,7 @@ function PracticeRoom() {
 
         <button
           type="button"
-          className="clickable-object violin-hotspot"
+          className={`${styles.clickableObject} ${styles.violinHotspot}`}
           onClick={() => setActiveModal('violin')}
           title="Click the violin"
           aria-label="Open violin strings puzzle"
@@ -57,19 +57,25 @@ function PracticeRoom() {
       </div>
 
       {activeModal && (
-        <div className="modal-overlay" onClick={() => setActiveModal(null)}>
-          {/* Stop clicks inside the puzzle from reaching the overlay and closing it */}
-          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-            <div className="modal-header">
+        <div
+          className={styles.modalOverlay}
+          onClick={() => setActiveModal(null)}
+        >
+          <div
+            className={styles.modalContent}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className={styles.modalHeader}>
               <button
-                className="close-button"
+                className={styles.closeButton}
                 onClick={() => setActiveModal(null)}
                 aria-label="Close puzzle"
               >
                 ×
               </button>
             </div>
-            <div className="modal-body">
+
+            <div className={styles.modalBody}>
               {renderModalContent()}
             </div>
           </div>
