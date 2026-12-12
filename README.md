@@ -1,4 +1,3 @@
-
 # Classical Music Themed Escape Room
 
 Welcome to the Classical Music Themed Escape Room! This is an interactive web-based escape room game where each room is inspired by elements of classical music. Solve puzzles, explore different rooms, and test your music knowledge!
@@ -82,17 +81,13 @@ Follow these conventions when adding a new room:
 In the room's JSX file:
 
 ```jsx
-import styles from './example-room.module.css';
+import styles from './example-room.module.css'
 
 function ExampleRoom() {
-  return (
-    <div className={styles.roomContainer}>
-      Example Room
-    </div>
-  );
+  return <div className={styles.roomContainer}>Example Room</div>
 }
 
-export default ExampleRoom;
+export default ExampleRoom
 ```
 
 In `example-room.module.css`:

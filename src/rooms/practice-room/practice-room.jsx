@@ -1,35 +1,30 @@
-
-import React, { useState } from 'react';
-import img from '../../assets/practice-room.webp';
-import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle';
-import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle';
-import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle';
-import styles from './practice-room.module.css';
+import React, { useState } from 'react'
+import img from '../../assets/practice-room.webp'
+import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle'
+import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle'
+import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle'
+import styles from './practice-room.module.css'
 
 function PracticeRoom() {
-  const [activeModal, setActiveModal] = useState(null);
+  const [activeModal, setActiveModal] = useState(null)
 
   const renderModalContent = () => {
     switch (activeModal) {
       case 'piano':
-        return <PianoScalesPuzzle />;
+        return <PianoScalesPuzzle />
       case 'sheet-music':
-        return <KeySignaturePuzzle />;
+        return <KeySignaturePuzzle />
       case 'violin':
-        return <ViolinStringsPuzzle />;
+        return <ViolinStringsPuzzle />
       default:
-        return null;
+        return null
     }
-  };
+  }
 
   return (
     <div className={styles.practiceRoom}>
       <div className={styles.roomContainer}>
-        <img
-          src={img}
-          alt="Practice Room"
-          draggable={false}
-        />
+        <img src={img} alt="Practice Room" draggable={false} />
 
         <button
           type="button"
@@ -75,14 +70,12 @@ function PracticeRoom() {
               </button>
             </div>
 
-            <div className={styles.modalBody}>
-              {renderModalContent()}
-            </div>
+            <div className={styles.modalBody}>{renderModalContent()}</div>
           </div>
         </div>
       )}
     </div>
-  );
+  )
 }
 
-export default PracticeRoom;
+export default PracticeRoom
