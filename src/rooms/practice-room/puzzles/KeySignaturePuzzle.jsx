@@ -1,9 +1,10 @@
-import '../practice-room.css'
+
+import styles from './KeySignaturePuzzle.module.css';
 
 function KeySignaturePuzzle() {
   return (
-    <div className="key-signature-puzzle">
-        A major, Bb major, B major, C major
+    <div className={styles.keySignaturePuzzle}>
+      A major, Bb major, B major, C major
     </div>
   );
 }

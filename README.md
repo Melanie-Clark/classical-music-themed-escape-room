@@ -1,3 +1,4 @@
+
 # Classical Music Themed Escape Room
 
 Welcome to the Classical Music Themed Escape Room! This is an interactive web-based escape room game where each room is inspired by elements of classical music. Solve puzzles, explore different rooms, and test your music knowledge!
@@ -21,12 +22,16 @@ Click here to see the live site: https://hannahro15.github.io/classical-music-th
 ### Installation
 
 1. Clone this repository:
+
    ```bash
    git clone https://github.com/hannahro15/classical-music-themed-escape-room.git
    cd classical-music-themed-escape-room
    ```
+
    If you want to contribute, fork the repository first and clone your fork instead.
+
 2. Install dependencies:
+
    ```bash
    npm install
    ```
@@ -39,7 +44,7 @@ Start the development server:
 npm run dev
 ```
 
-Then open [http://localhost:5173/classical-music-themed-escape-room/](http://localhost:5173/classical-music-themed-escape-room/) in your browser.
+Then open http://localhost:5173/classical-music-themed-escape-room/ in your browser.
 
 ### Deploying
 
@@ -59,6 +64,44 @@ Commit your changes first. The deploy stops with "Commit your changes before dep
   - `data/` - Room data
   - `assets/` - Room images
 - `public/` - Static files
+
+## Adding a Room
+
+Each room should keep its CSS scoped to that room using CSS Modules. This prevents styles from one room affecting other rooms.
+
+Follow these conventions when adding a new room:
+
+1. Create a CSS Module stylesheet using the `.module.css` extension.
+2. Import the stylesheet into the corresponding JSX file.
+3. Use the imported `styles` object for class names instead of regular global CSS class names.
+4. Apply the same convention to the room's puzzle components and their stylesheets.
+5. Avoid global CSS selectors in room-specific stylesheets.
+
+### CSS Modules Example
+
+In the room's JSX file:
+
+```jsx
+import styles from './example-room.module.css';
+
+function ExampleRoom() {
+  return (
+    <div className={styles.roomContainer}>
+      Example Room
+    </div>
+  );
+}
+
+export default ExampleRoom;
+```
+
+In `example-room.module.css`:
+
+```css
+.roomContainer {
+  padding: 20px;
+}
+```
 
 ## Contributing
 
