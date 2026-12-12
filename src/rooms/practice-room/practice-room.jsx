@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import img from '../../assets/practice-room.webp';
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle';
@@ -24,33 +25,49 @@ function PracticeRoom() {
   return (
     <div className="practice-room">
       <div className="room-container">
-        <img src={img} alt="Practice Room" />
+        <img
+          src={img}
+          alt="Practice Room"
+          draggable={false}
+        />
 
-        <div
+        <button
+          type="button"
           className="clickable-object keyboard-hotspot"
           onClick={() => setActiveModal('piano')}
           title="Click the piano keys"
+          aria-label="Open piano scales puzzle"
         />
 
-        <div
+        <button
+          type="button"
           className="clickable-object sheet-music-hotspot"
           onClick={() => setActiveModal('sheet-music')}
           title="Click the sheet music"
+          aria-label="Open key signature puzzle"
         />
 
-        <div
+        <button
+          type="button"
           className="clickable-object violin-hotspot"
           onClick={() => setActiveModal('violin')}
           title="Click the violin"
+          aria-label="Open violin strings puzzle"
         />
       </div>
 
       {activeModal && (
         <div className="modal-overlay" onClick={() => setActiveModal(null)}>
- {/* Stop clicks inside the puzzle from reaching the overlay and closing it */}
+          {/* Stop clicks inside the puzzle from reaching the overlay and closing it */}
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>
             <div className="modal-header">
-              <button className="close-button" onClick={() => setActiveModal(null)}>×</button>
+              <button
+                className="close-button"
+                onClick={() => setActiveModal(null)}
+                aria-label="Close puzzle"
+              >
+                ×
+              </button>
             </div>
             <div className="modal-body">
               {renderModalContent()}
