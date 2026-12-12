@@ -3,10 +3,10 @@
   width: 100%;
   margin: 0;
   padding: 0;
-  
 }
 
-h1, p {
+h1,
+p {
   margin-bottom: 1rem;
 }
 
@@ -23,7 +23,7 @@ p {
   text-decoration: none;
   font-size: 20px;
   color: white;
-  background-color: #8B4513;
+  background-color: #8b4513;
   padding: 10px 20px;
   border-radius: 5px;
   cursor: pointer;

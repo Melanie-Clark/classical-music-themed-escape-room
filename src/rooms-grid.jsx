@@ -19,7 +19,7 @@ function RoomsGrid() {
         ))}
       </div>
     </div>
-  );
+  )
 }
 
-export default RoomsGrid;
+export default RoomsGrid

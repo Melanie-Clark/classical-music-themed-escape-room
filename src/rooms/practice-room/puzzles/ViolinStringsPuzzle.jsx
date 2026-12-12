@@ -1,5 +1,4 @@
-
-import styles from './ViolinStringsPuzzle.module.css';
+import styles from './ViolinStringsPuzzle.module.css'
 
 function ViolinStringsPuzzle() {
   return (
@@ -25,10 +24,9 @@ function ViolinStringsPuzzle() {
         <div className={styles.violinTailpiece}></div>
         <div className={styles.violinChinrest}></div>
       </div>
-
       E A D G
     </div>
-  );
+  )
 }
 
-export default ViolinStringsPuzzle;
+export default ViolinStringsPuzzle

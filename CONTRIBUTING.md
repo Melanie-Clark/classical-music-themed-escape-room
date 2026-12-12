@@ -45,14 +45,16 @@ You'll need [Node.js](https://nodejs.org/) v20.19+ or v22.12+.
 4. If you add or change a puzzle, double-check the music theory (note names, key signatures, clefs) before opening a pull request.
 5. Check your change works on a phone-sized screen and using only a keyboard.
 6. Write short commit messages in the present tense, for example `Add a footer with the image credit`.
-7. Before you open a pull request, make sure both of these pass:
+7. Run Prettier before opening a pull request:
+   ```bash
+   npm run format
+   ```
+8. Before you open a pull request, make sure both of these pass:
    ```bash
    npm run lint
    npm run build
    ```
-8. Open a pull request and write `Closes #<issue number>` in the description. If your change affects how the game looks, add a screenshot.
-
-The game is already deployed at [hannahro15.github.io/classical-music-themed-escape-room](https://hannahro15.github.io/classical-music-themed-escape-room/), so you don't need to deploy anything. I'll publish your changes to the live site after merging.
+9. Open a pull request and write `Closes #<issue number>` in the description. If your change affects how the game looks, add a screenshot.
 
 ## Images, audio and fonts
 
