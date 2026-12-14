@@ -39,7 +39,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 15px;
+  padding: var(--space-2) var(--space-3);
 }
 
 .modalHeader h2 {
@@ -69,7 +69,7 @@
 }
 
 .modalBody {
-  padding: 30px;
+  padding: var(--space-4);
   background-image: url('../assets/puzzle-background-img.webp');
   background-size: cover;
   background-position: center;
@@ -83,11 +83,11 @@
 @media (max-width: 768px) {
   .modalContent {
     max-width: 90%;
-    margin: 20px;
+    margin: var(--space-3);
   }
 
   .modalBody {
-    padding: 20px;
+    padding: var(--space-3);
     font-size: 1rem;
   }
 }

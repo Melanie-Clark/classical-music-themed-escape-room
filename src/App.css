@@ -7,7 +7,7 @@
 
 h1,
 p {
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-3);
 }
 
 h1 {
@@ -24,7 +24,7 @@ p {
   font-size: 20px;
   color: white;
   background-color: #8b4513;
-  padding: 10px 20px;
+  padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-sm);
   cursor: pointer;
   border: none;
