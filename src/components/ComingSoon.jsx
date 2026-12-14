@@ -1,4 +1,3 @@
-
 import { Link, useParams } from 'react-router'
 import rooms from '../data/rooms'
 import './ComingSoon.css'
@@ -12,7 +11,7 @@ function ComingSoon() {
       <div className="coming-soon-content">
         {room ? (
           <>
-            <span className="coming-soon-label">COMING SOON</span>
+            <span className="coming-soon-label">Coming soon</span>
 
             <h1>{room.title} is coming soon!</h1>
 
@@ -22,18 +21,16 @@ function ComingSoon() {
               alt={room.alt}
             />
 
-            <p className="coming-soon-description">
-              {room.description}
-            </p>
+            <p className="coming-soon-description">{room.description}</p>
 
             <p className="coming-soon-message">
-              This room is currently under construction.
-              Check back soon for an exciting musical adventure!
+              This room is currently under construction. Check back soon for an
+              exciting musical adventure!
             </p>
           </>
         ) : (
           <>
-            <span className="coming-soon-label">ROOM NOT FOUND</span>
+            <span className="coming-soon-label">Room not found</span>
 
             <h1>No such room exists</h1>
 
