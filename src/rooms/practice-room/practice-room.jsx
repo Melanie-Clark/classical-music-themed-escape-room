@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react'
 import img from '../../assets/practice-room.webp'
 import PuzzleModal from '../../components/PuzzleModal'
