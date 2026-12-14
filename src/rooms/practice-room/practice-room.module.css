@@ -37,32 +37,36 @@
   appearance: none;
   padding: 0;
   margin: 0;
+  min-width: 44px;
+  min-height: 44px;
+  transform: translate(-50%, -50%);
+  touch-action: manipulation;
 }
 
 .clickableObject:hover {
   border-color: #ffd700;
   background-color: rgba(255, 255, 0, 0.5);
-  transform: scale(1.1);
+  transform: translate(-50%, -50%) scale(1.1);
 }
 
 .sheetMusicHotspot {
-  top: 38%;
-  left: 53%;
+  top: 44%;
+  left: 59.75%;
   width: 13.5%;
   height: 12%;
 }
 
 .keyboardHotspot {
-  top: 50.5%;
-  left: 41%;
+  top: 52.25%;
+  left: 56%;
   width: 30%;
   height: 3.5%;
   border-radius: 8px;
 }
 
 .violinHotspot {
-  top: 52%;
-  left: 80%;
+  top: 67%;
+  left: 85%;
   width: 10%;
   height: 30%;
   border-radius: 15px;
@@ -129,5 +133,15 @@
 
   .roomContainer {
     width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .sheetMusicHotspot {
+    top: 42%;
+  }
+
+  .keyboardHotspot {
+    top: 51.5%;
   }
 }
