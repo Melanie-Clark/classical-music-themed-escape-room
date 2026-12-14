@@ -29,52 +29,6 @@
   -webkit-user-drag: none;
 }
 
-.clickableObject {
-  position: absolute;
-  border: 2px solid #ff0000;
-  border-radius: var(--radius-round);
-  cursor: pointer;
-  transition: all 0.3s ease;
-  background-color: rgba(255, 0, 0, 0.3);
-  z-index: 10;
-  appearance: none;
-  padding: 0;
-  margin: 0;
-  min-width: 44px;
-  min-height: 44px;
-  transform: translate(-50%, -50%);
-  touch-action: manipulation;
-}
-
-.clickableObject:hover {
-  border-color: #ffd700;
-  background-color: rgba(255, 255, 0, 0.5);
-  transform: translate(-50%, -50%) scale(1.1);
-}
-
-.sheetMusicHotspot {
-  top: 44%;
-  left: 59.75%;
-  width: 13.5%;
-  height: 12%;
-}
-
-.keyboardHotspot {
-  top: 52.25%;
-  left: 56%;
-  width: 30%;
-  height: 3.5%;
-  border-radius: 8px;
-}
-
-.violinHotspot {
-  top: 67%;
-  left: 85%;
-  width: 10%;
-  height: 30%;
-  border-radius: 15px;
-}
-
 .messageBox {
   position: fixed;
   top: 50%;
@@ -137,15 +91,5 @@
   .roomContainer {
     width: 100%;
     max-height: none;
-  }
-}
-
-@media (max-width: 480px) {
-  .sheetMusicHotspot {
-    top: 42%;
-  }
-
-  .keyboardHotspot {
-    top: 51.5%;
   }
 }

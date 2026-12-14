@@ -1,3 +1,4 @@
+
 import { Link } from 'react-router'
 import './rooms-grid.css'
 import rooms from './data/rooms.js'
@@ -9,7 +10,13 @@ function RoomsGrid() {
       <div className="rooms-grid">
         {rooms.map((room) => (
           <div key={room.id} className="room-card">
-            <img src={room.image} alt={room.alt} />
+            <img
+              src={room.image}
+              alt={room.alt}
+              loading="lazy"
+              width="1024"
+              height="1024"
+            />
             <h3>{room.title}</h3>
             <p>{room.description}</p>
             <Link to={`/rooms/${room.id}`}>
