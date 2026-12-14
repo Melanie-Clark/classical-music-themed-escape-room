@@ -4,6 +4,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  box-sizing: border-box;
   padding: 20px;
   background-color: #f0f0f0;
   min-height: 100vh;
@@ -12,7 +13,10 @@
 .roomContainer {
   position: relative;
   display: inline-block;
+  width: min(100%, calc(100dvh - 140px));
+  aspect-ratio: 1 / 1;
   max-width: 100%;
+  max-height: calc(100dvh - 140px);
   user-select: none;
   -webkit-user-select: none;
   -webkit-touch-callout: none;
@@ -20,7 +24,7 @@
 
 .practiceRoom img {
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: contain;
   display: block;
   -webkit-user-drag: none;
@@ -129,5 +133,6 @@
 
   .roomContainer {
     width: 100%;
+    max-height: none;
   }
 }
