@@ -12,6 +12,8 @@
 
 .modalContent {
   background: white;
+  /* Dark text, because color-scheme: dark makes the default light. #94 will swap this for --color-text. */
+  color: #1a1a1a;
   border-radius: 15px;
   max-width: 500px;
   width: 90%;
