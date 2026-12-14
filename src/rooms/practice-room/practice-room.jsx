@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import img from '../../assets/practice-room.webp'
 import PuzzleModal from '../../components/PuzzleModal'
+import Hotspot from '../../components/Hotspot'
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle'
 import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle'
 import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle'
@@ -33,28 +34,33 @@ function PracticeRoom() {
       <div className={styles.roomContainer}>
         <img src={img} alt="Practice Room" draggable={false} />
 
-        <button
-          type="button"
-          className={`${styles.clickableObject} ${styles.keyboardHotspot}`}
+        <Hotspot
+          label="Open piano scales puzzle"
+          top={52.25}
+          left={56}
+          width={30}
+          height={3.5}
+          shape="rounded-rectangle"
           onClick={() => setActiveModal('piano')}
-          title="Click the piano keys"
-          aria-label="Open piano scales puzzle"
         />
 
-        <button
-          type="button"
-          className={`${styles.clickableObject} ${styles.sheetMusicHotspot}`}
+        <Hotspot
+          label="Open key signature puzzle"
+          top={44}
+          left={59.75}
+          width={13.5}
+          height={12}
           onClick={() => setActiveModal('sheet-music')}
-          title="Click the sheet music"
-          aria-label="Open key signature puzzle"
         />
 
-        <button
-          type="button"
-          className={`${styles.clickableObject} ${styles.violinHotspot}`}
+        <Hotspot
+          label="Open violin strings puzzle"
+          top={67}
+          left={85}
+          width={10}
+          height={30}
+          shape="rounded-rectangle"
           onClick={() => setActiveModal('violin')}
-          title="Click the violin"
-          aria-label="Open violin strings puzzle"
         />
       </div>
 
