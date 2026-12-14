@@ -33,7 +33,7 @@
   overflow: hidden;
   height: 100%;
 
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-shadow: --var(--shadow-card);
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
@@ -43,7 +43,7 @@
 .room-card:hover,
 .room-card:focus-within {
   transform: translateY(-4px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+  box-shadow: --var(--shadow-card-hover);
 }
 
 /* Room Images */
