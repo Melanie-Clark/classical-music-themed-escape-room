@@ -24,7 +24,7 @@
 /* Individual Room Cards */
 .room-card {
   background-color: #d8ad80;
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
   padding: 20px;
   text-align: center;
   display: flex;
@@ -51,7 +51,7 @@
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: var(--radius-lg);
   margin-bottom: 15px;
 }
 
@@ -80,7 +80,7 @@
   color: white;
   background-color: #333;
   border: none;
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
