@@ -1,8 +1,10 @@
+
 import { Routes, Route } from 'react-router'
 import './App.css'
 import HomePage from './components/home.jsx'
 import RoomsGrid from './rooms-grid.jsx'
 import PracticeRoom from './rooms/practice-room/practice-room.jsx'
+import ComingSoon from './components/ComingSoon.jsx'
 
 function App() {
   return (
@@ -10,15 +12,7 @@ function App() {
       <Route path="/" element={<HomePage />} />
       <Route path="/rooms" element={<RoomsGrid />} />
       <Route path="/rooms/practice-room" element={<PracticeRoom />} />
-      <Route
-        path="/rooms/:roomId"
-        element={
-          <div style={{ padding: '20px', textAlign: 'center' }}>
-            <h2>Room Coming Soon!</h2>
-            <p>This room is under construction. Check back soon!</p>
-          </div>
-        }
-      />
+      <Route path="/rooms/:roomId" element={<ComingSoon />} />
     </Routes>
   )
 }
