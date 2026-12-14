@@ -14,12 +14,12 @@
   background: white;
   /* Dark text, because color-scheme: dark makes the default light. #94 will swap this for --color-text. */
   color: #1a1a1a;
-  border-radius: 15px;
+  border-radius: var(--radius-lg);
   max-width: 500px;
   width: 90%;
   max-height: 80%;
   overflow: auto;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  box-shadow: var(--shadow-modal);
   animation: modalSlideIn 0.3s ease-out;
 }
 
@@ -39,7 +39,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 15px;
+  padding: var(--space-2) var(--space-3);
 }
 
 .modalHeader h2 {
@@ -60,7 +60,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
+  border-radius: var(--radius-round);
   transition: background-color 0.2s;
 }
 
@@ -69,13 +69,13 @@
 }
 
 .modalBody {
-  padding: 30px;
+  padding: var(--space-4);
   background-image: url('../assets/puzzle-background-img.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   min-height: 300px;
-  border-radius: 0 0 15px 15px;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
   font-size: 1.1rem;
   line-height: 1.6;
 }
@@ -83,11 +83,11 @@
 @media (max-width: 768px) {
   .modalContent {
     max-width: 90%;
-    margin: 20px;
+    margin: var(--space-3);
   }
 
   .modalBody {
-    padding: 20px;
+    padding: var(--space-3);
     font-size: 1rem;
   }
 }

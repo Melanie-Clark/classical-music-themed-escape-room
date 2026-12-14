@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  padding: 20px;
+  padding: var(--space-3);
   background-color: #f0f0f0;
   min-height: 100vh;
 }
@@ -36,20 +36,20 @@
   transform: translate(-50%, -50%);
   background: white;
   border: 2px solid #333;
-  border-radius: 10px;
-  padding: 20px;
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
   max-width: 400px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  box-shadow: var(--shadow-modal);
   z-index: 1000;
 }
 
 .messageBox button {
-  margin-top: 10px;
-  padding: 8px 16px;
+  margin-top: var(--space-2);
+  padding: var(--space-2) var(--space-3);
   background-color: #8b4513;
   color: white;
   border: none;
-  border-radius: 5px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
@@ -58,7 +58,7 @@
 }
 
 .progress {
-  margin-top: 20px;
+  margin-top: var(--space-3);
   text-align: center;
   font-size: 16px;
 }
@@ -85,7 +85,7 @@
 
 @media (max-width: 768px) {
   .practiceRoom {
-    padding: 10px;
+    padding: var(--space-2);
   }
 
   .roomContainer {
