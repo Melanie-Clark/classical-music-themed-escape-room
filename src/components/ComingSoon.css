@@ -1,0 +1,127 @@
+
+.coming-soon-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #000;
+  color: #fff;
+}
+
+.coming-soon-content {
+  width: 100%;
+  max-width: 750px;
+  padding: 40px;
+  text-align: center;
+  background: #242424;
+  border: 1px solid #8b4513;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(139, 69, 19, 0.2);
+}
+
+.coming-soon-label {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  color: #f0c08a;
+  background: rgba(139, 69, 19, 0.25);
+  border: 1px solid #8b4513;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.coming-soon-content h1 {
+  margin: 0 0 25px;
+  color: #f0c08a;
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.2;
+}
+
+.coming-soon-image {
+  display: block;
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 0 auto 25px;
+  border: 2px solid #8b4513;
+}
+
+.coming-soon-description {
+  margin-bottom: 15px;
+  color: #e0c4a5;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.coming-soon-message {
+  margin-bottom: 30px;
+  color: #ccc;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.back-to-rooms {
+  display: inline-block;
+  padding: 12px 25px;
+  color: #fff;
+  background: #8b4513;
+  border: 1px solid #a65b26;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.back-to-rooms:hover {
+  background: #a65b26;
+  transform: translateY(-2px);
+}
+
+.back-to-rooms:focus-visible {
+  outline: 3px solid #f0c08a;
+  outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  .coming-soon-page {
+    padding: 20px 12px;
+  }
+
+  .coming-soon-content {
+    padding: 25px 16px;
+  }
+
+  .coming-soon-content h1 {
+    font-size: 30px;
+  }
+
+  .coming-soon-image {
+    max-height: 220px;
+  }
+
+  .coming-soon-description {
+    font-size: 16px;
+  }
+
+  .coming-soon-message {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back-to-rooms {
+    transition: none;
+  }
+
+  .back-to-rooms:hover {
+    transform: none;
+  }
+}
