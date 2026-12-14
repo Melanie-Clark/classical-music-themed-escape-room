@@ -1,5 +1,7 @@
+
 import React, { useState } from 'react'
 import img from '../../assets/practice-room.webp'
+import PuzzleModal from '../../components/PuzzleModal'
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle'
 import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle'
 import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle'
@@ -19,6 +21,12 @@ function PracticeRoom() {
       default:
         return null
     }
+  }
+
+  const modalTitles = {
+    piano: 'Piano Scales',
+    'sheet-music': 'Key Signature',
+    violin: 'Violin Strings',
   }
 
   return (
@@ -51,29 +59,13 @@ function PracticeRoom() {
         />
       </div>
 
-      {activeModal && (
-        <div
-          className={styles.modalOverlay}
-          onClick={() => setActiveModal(null)}
-        >
-          <div
-            className={styles.modalContent}
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className={styles.modalHeader}>
-              <button
-                className={styles.closeButton}
-                onClick={() => setActiveModal(null)}
-                aria-label="Close puzzle"
-              >
-                ×
-              </button>
-            </div>
-
-            <div className={styles.modalBody}>{renderModalContent()}</div>
-          </div>
-        </div>
-      )}
+      <PuzzleModal
+        title={modalTitles[activeModal]}
+        open={Boolean(activeModal)}
+        onClose={() => setActiveModal(null)}
+      >
+        {renderModalContent()}
+      </PuzzleModal>
     </div>
   )
 }
