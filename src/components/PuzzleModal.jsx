@@ -1,4 +1,3 @@
-
 import styles from './PuzzleModal.module.css'
 
 function PuzzleModal({ title, open, onClose, children }) {
