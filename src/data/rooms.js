@@ -33,7 +33,7 @@ const rooms = [
   },
   {
     id: 'baroque-room',
-    title: 'Baroque Room',
+    title: 'The Baroque Room',
     description:
       "Navigate the ornate complexity of Bach's intricate musical puzzles.",
     image: baroqueRoomImg,
@@ -48,10 +48,10 @@ const rooms = [
   },
   {
     id: 'opera-stage',
-    title: 'The Opera',
+    title: 'The Opera Stage',
     description: 'Where drama and music collide in spectacular challenges.',
     image: operaStageImg,
-    alt: 'The Opera',
+    alt: 'The Opera Stage',
   },
   {
     id: 'string-workshop',
