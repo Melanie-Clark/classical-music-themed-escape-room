@@ -1,4 +1,3 @@
-
 .coming-soon-page {
   min-height: 100vh;
   width: 100%;
@@ -32,6 +31,7 @@
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .coming-soon-content h1 {
