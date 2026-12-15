@@ -1,7 +1,7 @@
 
 import { Link } from 'react-router'
-import './rooms-grid.css'
-import rooms from './data/rooms.js'
+import './RoomsGrid.css'
+import rooms from '../data/rooms.js'
 
 function RoomsGrid() {
   return (
