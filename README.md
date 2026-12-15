@@ -106,6 +106,10 @@ Contributions are welcome, from developers and musicians alike. Some issues, lik
 
 Read the [contributing guide](CONTRIBUTING.md) to get started. By taking part, you agree to follow the [code of conduct](CODE_OF_CONDUCT.md).
 
+## Contributors
+
+Thank you to everyone who has helped build this game, including people who checked puzzles, reported bugs or reviewed pull requests. See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the full list, or the [GitHub contributors graph](https://github.com/hannahro15/classical-music-themed-escape-room/graphs/contributors).
+
 ## License
 
 The code is licensed under the [MIT License](LICENSE).
