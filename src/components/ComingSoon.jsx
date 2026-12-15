@@ -15,11 +15,7 @@ function ComingSoon() {
 
             <h1>{room.title} is coming soon!</h1>
 
-            <img
-              className={styles.comingSoonImage}
-              src={room.image}
-              alt={room.alt}
-            />
+            <img className={styles.comingSoonImage} src={room.image} alt="" />
 
             <p className={styles.comingSoonDescription}>{room.description}</p>
 
