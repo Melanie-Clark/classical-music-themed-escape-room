@@ -8,7 +8,12 @@ function RoomsPage() {
       <h2>Select a Room</h2>
       <div className="rooms-grid">
         {rooms.map((room) => (
-          <Link to={`/rooms/${room.id}`} className="room-card" key={room.id} aria-label={`Enter ${room.title}`}>
+          <Link
+            to={`/rooms/${room.id}`}
+            className="room-card"
+            key={room.id}
+            aria-label={`Enter ${room.title}`}
+          >
             <img
               src={room.image}
               alt={room.alt}
