@@ -1,12 +1,12 @@
-import practiceRoomImg from '../assets/practice-room.webp'
-import musicLibraryImg from '../assets/music-library.webp'
-import composersStudyImg from '../assets/composers-study.webp'
-import baroqueRoomImg from '../assets/baroque-room.webp'
-import mozartRoomImg from '../assets/mozart-room.webp'
-import operaStageImg from '../assets/opera-stage.webp'
-import stringWorkshopImg from '../assets/string-workshop.webp'
-import woodwindWorkshopImg from '../assets/woodwind-workshop.webp'
-import concertHallImg from '../assets/concert-hall.webp'
+import practiceRoomImg from '../assets/images/rooms/practice-room.webp'
+import musicLibraryImg from '../assets/images/rooms/music-library.webp'
+import composersStudyImg from '../assets/images/rooms/composers-study.webp'
+import baroqueRoomImg from '../assets/images/rooms/baroque-room.webp'
+import mozartRoomImg from '../assets/images/rooms/mozart-room.webp'
+import operaStageImg from '../assets/images/rooms/opera-stage.webp'
+import stringWorkshopImg from '../assets/images/rooms/string-workshop.webp'
+import woodwindWorkshopImg from '../assets/images/rooms/woodwind-workshop.webp'
+import concertHallImg from '../assets/images/rooms/concert-hall.webp'
 
 const rooms = [
   {

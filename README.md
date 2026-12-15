@@ -58,11 +58,11 @@ Commit your changes first. The deploy stops with "Commit your changes before dep
 ## Project Structure
 
 - `src/` - React components, styles, and assets
-  - `components/` - Room components
-  - `rooms/` - Individual rooms and their puzzles
-  - `pages/` - Home and Room grid pages
+  - `assets/images/` - Background and Room images
+  - `components/` - Reusable UI components
   - `data/` - Room data
-  - `assets/` - Room images
+  - `pages/` - `HomePage.jsx` and `RoomsPage.jsx` with stylesheets
+  - `rooms/` - Individual rooms and their puzzles
 - `public/` - Static files
 
 ## Adding a Room
