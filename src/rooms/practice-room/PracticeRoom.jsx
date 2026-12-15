@@ -32,7 +32,11 @@ function PracticeRoom() {
   return (
     <div className={styles.practiceRoom}>
       <div className={styles.roomContainer}>
-        <img src={practiceRoomImage} alt="Practice Room" draggable={false} />
+        <img
+          src={practiceRoomImage}
+          alt="A music practice room with a piano, open sheet music, a cushioned piano stool, a violin on a stand, an armchair, a tall plant in the corner acoustic panels on the walls and sheet music scattered on the floor around a set of headphones."
+          draggable={false}
+        />
 
         <Hotspot
           label="Open piano scales puzzle"

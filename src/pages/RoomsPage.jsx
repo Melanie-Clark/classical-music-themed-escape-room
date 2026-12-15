@@ -16,7 +16,7 @@ function RoomsPage() {
           >
             <img
               src={room.image}
-              alt={room.alt}
+              alt=""
               loading="lazy"
               width="1024"
               height="1024"
