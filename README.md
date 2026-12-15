@@ -58,10 +58,11 @@ Commit your changes first. The deploy stops with "Commit your changes before dep
 ## Project Structure
 
 - `src/` - React components, styles, and assets
-  - `components/` - The home page
-  - `rooms/` - Individual rooms and their puzzles
+  - `assets/images/` - Background and Room images
+  - `components/` - Reusable UI components
   - `data/` - Room data
-  - `assets/` - Room images
+  - `pages/` - `HomePage.jsx` and `RoomsPage.jsx` with stylesheets
+  - `rooms/` - Individual rooms and their puzzles
 - `public/` - Static files
 
 ## Adding a Room
@@ -81,7 +82,7 @@ Follow these conventions when adding a new room:
 In the room's JSX file:
 
 ```jsx
-import styles from './example-room.module.css'
+import styles from './ExampleRoom.module.css'
 
 function ExampleRoom() {
   return <div className={styles.roomContainer}>Example Room</div>
@@ -90,7 +91,7 @@ function ExampleRoom() {
 export default ExampleRoom
 ```
 
-In `example-room.module.css`:
+In `ExampleRoom.module.css`:
 
 ```css
 .roomContainer {

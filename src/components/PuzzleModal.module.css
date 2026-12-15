@@ -70,7 +70,7 @@
 
 .modalBody {
   padding: var(--space-4);
-  background-image: url('../assets/puzzle-background-img.webp');
+  background-image: url('../assets/images/backgrounds/puzzle-background.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

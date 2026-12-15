@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router'
 import rooms from '../data/rooms'
-import './ComingSoon.css'
+import './ComingSoon.module.css'
 
 function ComingSoon() {
   const { roomId } = useParams()

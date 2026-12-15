@@ -1,9 +1,8 @@
-
 import { Link } from 'react-router'
-import './rooms-grid.css'
-import rooms from './data/rooms.js'
+import './RoomsPage.css'
+import rooms from '../data/rooms.js'
 
-function RoomsGrid() {
+function RoomsPage() {
   return (
     <div className="rooms-grid-container">
       <h2>Select a Room</h2>
@@ -29,4 +28,4 @@ function RoomsGrid() {
   )
 }
 
-export default RoomsGrid
+export default RoomsPage

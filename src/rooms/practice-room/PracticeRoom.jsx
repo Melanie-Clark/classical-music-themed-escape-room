@@ -1,11 +1,11 @@
-import React, { useState } from 'react'
-import img from '../../assets/practice-room.webp'
+import { useState } from 'react'
+import practiceRoomImage from '../../assets/images/rooms/practice-room.webp'
 import PuzzleModal from '../../components/PuzzleModal'
 import Hotspot from '../../components/Hotspot'
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle'
 import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle'
 import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle'
-import styles from './practice-room.module.css'
+import styles from './PracticeRoom.module.css'
 
 function PracticeRoom() {
   const [activeModal, setActiveModal] = useState(null)
@@ -32,7 +32,7 @@ function PracticeRoom() {
   return (
     <div className={styles.practiceRoom}>
       <div className={styles.roomContainer}>
-        <img src={img} alt="Practice Room" draggable={false} />
+        <img src={practiceRoomImage} alt="Practice Room" draggable={false} />
 
         <Hotspot
           label="Open piano scales puzzle"

@@ -1,15 +1,6 @@
-import React from 'react'
 import styles from './Hotspot.module.css'
 
-function Hotspot({
-  label,
-  top,
-  left,
-  width,
-  height,
-  shape,
-  onClick,
-}) {
+function Hotspot({ label, top, left, width, height, shape, onClick }) {
   return (
     <button
       type="button"
