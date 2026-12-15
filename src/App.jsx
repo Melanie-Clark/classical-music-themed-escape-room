@@ -2,7 +2,7 @@ import { Routes, Route } from 'react-router'
 import './App.css'
 import HomePage from './components/HomePage.jsx'
 import RoomsPage from './RoomsPage.jsx'
-import PracticeRoom from './rooms/practice-room/practice-room.jsx'
+import PracticeRoom from './rooms/practice-room/PracticeRoom.jsx'
 import ComingSoon from './components/ComingSoon.jsx'
 
 function App() {

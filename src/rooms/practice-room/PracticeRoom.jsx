@@ -1,11 +1,10 @@
-import React, { useState } from 'react'
-import img from '../../assets/practice-room.webp'
+import img from '../../assets/Practice-room.webp'
 import PuzzleModal from '../../components/PuzzleModal'
 import Hotspot from '../../components/Hotspot'
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle'
 import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle'
 import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle'
-import styles from './practice-room.module.css'
+import styles from './PracticeRoom.module.css'
 
 function PracticeRoom() {
   const [activeModal, setActiveModal] = useState(null)
