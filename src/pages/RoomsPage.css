@@ -36,6 +36,7 @@
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
+  border: 2px solid transparent;
 }
 
 /* Hover and Keyboard Focus Effects */
