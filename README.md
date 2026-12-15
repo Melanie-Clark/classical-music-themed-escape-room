@@ -82,7 +82,7 @@ Follow these conventions when adding a new room:
 In the room's JSX file:
 
 ```jsx
-import styles from './example-room.module.css'
+import styles from './ExampleRoom.module.css'
 
 function ExampleRoom() {
   return <div className={styles.roomContainer}>Example Room</div>
@@ -91,7 +91,7 @@ function ExampleRoom() {
 export default ExampleRoom
 ```
 
-In `example-room.module.css`:
+In `ExampleRoom.module.css`:
 
 ```css
 .roomContainer {
