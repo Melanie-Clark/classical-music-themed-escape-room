@@ -1,0 +1,16 @@
+# Contributors
+
+Thank you to everyone who has helped build the Classical Music Themed Escape Room, whether with code, puzzle checks, bug reports or reviews.
+
+1. [hannahro15](https://github.com/hannahro15)
+2. [stefzt](https://github.com/stefzt)
+3. [TysonThurman](https://github.com/TysonThurman)
+4. [saadBinMumtaz](https://github.com/saadBinMumtaz)
+5. [ankit2008-aky](https://github.com/ankit2008-aky)
+6. [Junaidm678](https://github.com/Junaidm678)
+7. [agenticsymphony-tech](https://github.com/agenticsymphony-tech)
+8. [burhanriaz](https://github.com/burhanriaz)
+9. [francis-r-code](https://github.com/francis-r-code)
+10. [shiwng](https://github.com/shiwng)
+11. [mehmetalikaner](https://github.com/mehmetalikaner)
+12. [Melanie-Clark](https://github.com/Melanie-Clark)

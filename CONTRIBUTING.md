@@ -55,6 +55,7 @@ You'll need [Node.js](https://nodejs.org/) v20.19+ or v22.12+.
    npm run build
    ```
 9. Open a pull request and write `Closes #<issue number>` in the description. If your change affects how the game looks, add a screenshot.
+10. Add your name, with a link to your GitHub profile, to the bottom of [CONTRIBUTORS.md](CONTRIBUTORS.md) in your pull request. If you helped without a pull request, for example by checking a puzzle or reporting a bug, I'll add you myself.
 
 ## Images, audio and fonts
 
