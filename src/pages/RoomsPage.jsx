@@ -1,4 +1,3 @@
-
 import { Link } from 'react-router'
 import './RoomsPage.css'
 import rooms from '../data/rooms.js'
