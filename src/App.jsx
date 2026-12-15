@@ -1,6 +1,6 @@
 import { Routes, Route } from 'react-router'
 import './App.css'
-import HomePage from './components/home.jsx'
+import HomePage from './components/HomePage.jsx'
 import RoomsGrid from './rooms-grid.jsx'
 import PracticeRoom from './rooms/practice-room/practice-room.jsx'
 import ComingSoon from './components/ComingSoon.jsx'
