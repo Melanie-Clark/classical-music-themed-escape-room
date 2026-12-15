@@ -26,6 +26,8 @@
   background-color: #d8ad80;
   border-radius: var(--radius-lg);
   padding: var(--space-3);
+  color: inherit;
+  text-decoration: none;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -82,11 +84,6 @@
   border: none;
   border-radius: var(--radius-sm);
   cursor: pointer;
-}
-
-.enter-room-btn:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 3px;
 }
 
 /* Page Title */
