@@ -1,4 +1,4 @@
-.coming-soon-page {
+.comingSoonPage {
   min-height: 100vh;
   width: 100%;
   display: flex;
@@ -9,7 +9,7 @@
   color: #fff;
 }
 
-.coming-soon-content {
+.comingSoonContent {
   width: 100%;
   max-width: 750px;
   padding: var(--space-5);
@@ -20,7 +20,7 @@
   box-shadow: var(--shadow-card);
 }
 
-.coming-soon-label {
+.comingSoonLabel {
   display: inline-block;
   margin-bottom: var(--space-3);
   padding: var(--space-2) var(--space-3);
@@ -34,14 +34,14 @@
   text-transform: uppercase;
 }
 
-.coming-soon-content h1 {
+.comingSoonContent h1 {
   margin: 0 0 var(--space-4);
   color: #f0c08a;
   font-size: clamp(28px, 5vw, 42px);
   line-height: 1.2;
 }
 
-.coming-soon-image {
+.comingSoonImage {
   display: block;
   width: 100%;
   max-height: 350px;
@@ -51,21 +51,21 @@
   border: 2px solid #8b4513;
 }
 
-.coming-soon-description {
+.comingSoonDescription {
   margin-bottom: var(--space-3);
   color: #e0c4a5;
   font-size: 19px;
   line-height: 1.6;
 }
 
-.coming-soon-message {
+.comingSoonMessage {
   margin-bottom: var(--space-4);
   color: #ccc;
   font-size: 16px;
   line-height: 1.7;
 }
 
-.back-to-rooms {
+.backToRooms {
   display: inline-block;
   padding: var(--space-2) var(--space-4);
   color: #fff;
@@ -80,48 +80,48 @@
     transform 0.2s ease;
 }
 
-.back-to-rooms:hover {
+.backToRooms:hover {
   background: #a65b26;
   transform: translateY(-2px);
 }
 
-.back-to-rooms:focus-visible {
+.backToRooms:focus-visible {
   outline: 3px solid #f0c08a;
   outline-offset: 4px;
 }
 
 @media (max-width: 480px) {
-  .coming-soon-page {
+  .comingSoonPage {
     padding: var(--space-3) var(--space-2);
   }
 
-  .coming-soon-content {
+  .comingSoonContent {
     padding: var(--space-4) var(--space-3);
   }
 
-  .coming-soon-content h1 {
+  .comingSoonContent h1 {
     font-size: 30px;
   }
 
-  .coming-soon-image {
+  .comingSoonImage {
     max-height: 220px;
   }
 
-  .coming-soon-description {
+  .comingSoonDescription {
     font-size: 16px;
   }
 
-  .coming-soon-message {
+  .comingSoonMessage {
     font-size: 14px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .back-to-rooms {
+  .backToRooms {
     transition: none;
   }
 
-  .back-to-rooms:hover {
+  .backToRooms:hover {
     transform: none;
   }
 }

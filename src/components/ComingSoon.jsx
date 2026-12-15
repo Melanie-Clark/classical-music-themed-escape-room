@@ -1,46 +1,46 @@
 import { Link, useParams } from 'react-router'
 import rooms from '../data/rooms'
-import './ComingSoon.module.css'
+import styles from './ComingSoon.module.css'
 
 function ComingSoon() {
   const { roomId } = useParams()
   const room = rooms.find((item) => item.id === roomId)
 
   return (
-    <main className="coming-soon-page">
-      <div className="coming-soon-content">
+    <main className={styles.comingSoonPage}>
+      <div className={styles.comingSoonContent}>
         {room ? (
           <>
-            <span className="coming-soon-label">Coming soon</span>
+            <span className={styles.comingSoonLabel}>Coming soon</span>
 
             <h1>{room.title} is coming soon!</h1>
 
             <img
-              className="coming-soon-image"
+              className={styles.comingSoonImage}
               src={room.image}
               alt={room.alt}
             />
 
-            <p className="coming-soon-description">{room.description}</p>
+            <p className={styles.comingSoonDescription}>{room.description}</p>
 
-            <p className="coming-soon-message">
+            <p className={styles.comingSoonMessage}>
               This room is currently under construction. Check back soon for an
               exciting musical adventure!
             </p>
           </>
         ) : (
           <>
-            <span className="coming-soon-label">Room not found</span>
+            <span className={styles.comingSoonLabel}>Room not found</span>
 
             <h1>No such room exists</h1>
 
-            <p className="coming-soon-message">
+            <p className={styles.comingSoonMessage}>
               Sorry, we couldn't find the room you're looking for.
             </p>
           </>
         )}
 
-        <Link to="/rooms" className="back-to-rooms">
+        <Link to="/rooms" className={styles.backToRooms}>
           ← Back to rooms
         </Link>
       </div>
