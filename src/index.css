@@ -5,11 +5,6 @@
 }
 
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
   color-scheme: dark;
 
   /* Spacing */
@@ -30,24 +25,8 @@
   --shadow-modal: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
-body,
-html {
-  margin: 0;
-  padding: 0;
-}
-
-button {
-  border-radius: var(--radius-sm);
-  border: 1px solid transparent;
-  padding: var(--space-2) var(--space-3);
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  color: inherit;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #555;
+/* See issue #94: Define the colour palette as CSS variables */
+.body {
+  .background-color: #1b1412;
+  .text-color: #2b1d16;
 }
