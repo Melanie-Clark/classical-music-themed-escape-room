@@ -13,6 +13,7 @@ function RoomsPage() {
             className="room-card"
             key={room.id}
             aria-label={`Enter ${room.title}`}
+            aria-describedby={`${room.id}-description`}
           >
             <img
               src={room.image}
@@ -22,7 +23,7 @@ function RoomsPage() {
               height="1024"
             />
             <h3>{room.title}</h3>
-            <p>{room.description}</p>
+            <p id={`${room.id}-description`}>{room.description}</p>
             <span className="enter-room-btn" aria-hidden="true">
               Click here to enter
             </span>

@@ -16,3 +16,4 @@ Thank you to everyone who has helped build the Classical Music Themed Escape Roo
 12. [Melanie-Clark](https://github.com/Melanie-Clark)
 13. [rxt1k](https://github.com/rxt1k)
 14. [mishravaibhav-code](https://github.com/mishravaibhav-code)
+15. [mckaistudio](https://github.com/mckaistudio)
