@@ -3,7 +3,7 @@ import './HomePage.css'
 
 function HomePage() {
   return (
-    <div className="home-page">
+    <main className="home-page">
       <h1>Classical Music Themed Escape room</h1>
       <p>Please click enter to select a room and to begin your adventure!</p>
       <Link to="/rooms" id="enter-btn">
@@ -20,7 +20,7 @@ function HomePage() {
         </ol>
         <p>Your progress is saved in this browser.</p>
       </section>
-    </div>
+    </main>
   )
 }
 

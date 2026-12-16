@@ -4,8 +4,8 @@ import rooms from '../data/rooms.js'
 
 function RoomsPage() {
   return (
-    <div className="rooms-grid-container">
-      <h2>Select a Room</h2>
+    <main className="rooms-grid-container">
+      <h1>Select a Room</h1>
       <div className="rooms-grid">
         {rooms.map((room) => (
           <Link
@@ -21,7 +21,7 @@ function RoomsPage() {
               width="1024"
               height="1024"
             />
-            <h3>{room.title}</h3>
+            <h2>{room.title}</h2>
             <p>{room.description}</p>
             <span className="enter-room-btn" aria-hidden="true">
               Click here to enter
@@ -29,7 +29,7 @@ function RoomsPage() {
           </Link>
         ))}
       </div>
-    </div>
+    </main>
   )
 }
 

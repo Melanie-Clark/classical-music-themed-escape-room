@@ -55,7 +55,7 @@
 }
 
 /* Room Titles */
-.room-card h3 {
+.room-card h2 {
   margin: var(--space-2) 0;
   color: #333;
   font-size: 1.2rem;
@@ -84,7 +84,7 @@
 }
 
 /* Page Title */
-h2 {
+h1 {
   text-align: center;
   color: white;
   margin: var(--space-3) 0;
