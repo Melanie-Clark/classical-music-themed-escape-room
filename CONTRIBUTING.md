@@ -49,10 +49,11 @@ You'll need [Node.js](https://nodejs.org/) v20.19+ or v22.12+.
    ```bash
    npm run format
    ```
-8. Before you open a pull request, make sure both of these pass:
+8. Before you open a pull request, make sure all of these pass:
    ```bash
    npm run lint
    npm run build
+   npm run test:run
    ```
 9. Open a pull request and write `Closes #<issue number>` in the description. If your change affects how the game looks, add a screenshot.
 10. Add your name, with a link to your GitHub profile, to the bottom of [CONTRIBUTORS.md](CONTRIBUTORS.md) in your pull request. If you helped without a pull request, for example by checking a puzzle or reporting a bug, I'll add you myself.

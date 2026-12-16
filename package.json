@@ -13,7 +13,9 @@
     "preview": "vite preview",
     "check-clean": "git diff --quiet HEAD || (echo 'Commit your changes before deploying' && exit 1)",
     "predeploy": "npm run check-clean && npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "test": "vitest",
+    "test:run": "vitest run"
   },
   "dependencies": {
     "react": "^19.1.1",
