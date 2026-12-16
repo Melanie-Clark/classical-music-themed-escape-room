@@ -28,3 +28,13 @@
   outline: 3px solid #005fcc;
   outline-offset: 3px;
 }
+@media (forced-colors: active) {
+  .hotspot {
+    border: 2px solid ButtonText;
+  }
+
+  .hotspot:hover,
+  .hotspot:focus-visible {
+    border-color: Highlight;
+  }
+}

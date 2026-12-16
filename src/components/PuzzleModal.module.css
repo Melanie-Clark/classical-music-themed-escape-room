@@ -21,6 +21,7 @@
   overflow: auto;
   box-shadow: var(--shadow-modal);
   animation: modalSlideIn 0.3s ease-out;
+  border: 2px solid transparent;
 }
 
 @keyframes modalSlideIn {
@@ -55,8 +56,8 @@
   font-size: 2rem;
   cursor: pointer;
   padding: 0;
-  width: 30px;
-  height: 30px;
+  width: 44px;
+  height: 44px;
   display: flex;
   align-items: center;
   justify-content: center;
