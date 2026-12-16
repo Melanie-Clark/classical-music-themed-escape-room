@@ -17,11 +17,13 @@
   border-radius: var(--radius-lg);
   max-width: 500px;
   width: 90%;
-  max-height: 80%;
-  overflow: auto;
+  max-height: 90vh;
+  max-height: 90dvh;
   box-shadow: var(--shadow-modal);
   animation: modalSlideIn 0.3s ease-out;
   border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
 }
 
 @keyframes modalSlideIn {
@@ -75,6 +77,7 @@
   border-radius: 0 0 var(--radius-lg) var(--radius-lg);
   font-size: 1.1rem;
   line-height: 1.6;
+  overflow: auto;
 }
 
 @media (max-width: 768px) {
