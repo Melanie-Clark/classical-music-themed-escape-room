@@ -46,8 +46,9 @@ npm run dev
 Then open http://localhost:5173/classical-music-themed-escape-room/ in your browser.
 
 ### Scripts
-| Command | Description |
-|---|---|
+
+| Command    | Description             |
+| ---------- | ----------------------- |
 | `npm test` | Run tests in watch mode |
 
 ### Deploying
