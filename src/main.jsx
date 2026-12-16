@@ -9,7 +9,7 @@ const root = document.getElementById('root')
 
 ReactDOM.createRoot(root).render(
   <React.StrictMode>
-    <BrowserRouter basename="/classical-music-themed-escape-room">
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <App />
     </BrowserRouter>
