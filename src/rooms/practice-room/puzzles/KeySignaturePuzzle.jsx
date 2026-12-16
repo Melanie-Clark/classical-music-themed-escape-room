@@ -68,9 +68,7 @@ function KeySignaturePuzzle({ onSolved = () => {} }) {
   return (
     <div className={styles.keySignaturePuzzle}>
       <div className={styles.clue}>
-        <p className={styles.keys}>
-          A major · B♭ major · B major · C major
-        </p>
+        <p className={styles.keys}>A major · B♭ major · B major · C major</p>
         <p className={styles.hint}>Count the sharps or flats.</p>
       </div>
 
@@ -88,9 +86,7 @@ function KeySignaturePuzzle({ onSolved = () => {} }) {
                 pattern="[0-9]*"
                 maxLength={1}
                 value={digit}
-                onChange={(event) =>
-                  handleChange(index, event.target.value)
-                }
+                onChange={(event) => handleChange(index, event.target.value)}
                 onKeyDown={(event) => handleKeyDown(index, event)}
                 aria-label={`Digit ${index + 1} of 4`}
                 autoComplete="off"
