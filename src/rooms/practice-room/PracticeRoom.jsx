@@ -34,7 +34,8 @@ function PracticeRoom() {
       <div className={styles.roomContainer}>
         <img
           src={practiceRoomImage}
-          alt="A music practice room with a piano, open sheet music, a cushioned piano stool, a violin on a stand, an armchair, a tall plant in the corner acoustic panels on the walls and sheet music scattered on the floor around a set of headphones."
+          alt="A music practice room with a piano, open sheet music, a cushioned piano stool, a violin on a stand, an armchair, 
+          a tall plant in the corner, acoustic panels on the walls and sheet music scattered on the floor around a set of headphones."
           draggable={false}
         />
 
