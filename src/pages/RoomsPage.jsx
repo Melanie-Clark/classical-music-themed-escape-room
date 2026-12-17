@@ -7,7 +7,7 @@ function RoomsPage() {
     <main className="rooms-grid-container">
       <h1>Select a Room</h1>
       <div className="rooms-grid">
-        {rooms.map((room) => (
+        {rooms.map((room, index) => (
           <Link
             to={`/rooms/${room.id}`}
             className="room-card"
@@ -16,11 +16,11 @@ function RoomsPage() {
             aria-describedby={`${room.id}-description`}
           >
             <img
-              src={room.image}
+              src={room.cardImage}
               alt=""
-              loading="lazy"
-              width="1024"
-              height="1024"
+              loading={index < 3 ? 'eager' : 'lazy'}
+              width="600"
+              height="600"
             />
             <h2>{room.title}</h2>
             <p id={`${room.id}-description`}>{room.description}</p>
