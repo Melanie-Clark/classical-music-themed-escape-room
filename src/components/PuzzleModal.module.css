@@ -11,7 +11,8 @@
 }
 
 .modalContent {
-  background: white;
+  /* Keep this matched with .room-card; #94 will replace both with --color-surface. */
+  background: #d8ad80;
   /* Dark text, because color-scheme: dark makes the default light. #94 will swap this for --color-text. */
   color: #1a1a1a;
   border-radius: var(--radius-lg);
