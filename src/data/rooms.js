@@ -18,6 +18,7 @@ import stringWorkshopCardImg from '../assets/images/rooms/cards/string-workshop.
 import woodwindWorkshopCardImg from '../assets/images/rooms/cards/woodwind-workshop.webp'
 import concertHallCardImg from '../assets/images/rooms/cards/concert-hall.webp'
 
+// Rooms are listed in play order, which is also their unlock order.
 const rooms = [
   {
     id: 'practice-room',
@@ -29,6 +30,15 @@ const rooms = [
     intro:
       "You slip into the practice room for one last run-through. The door swings shut behind you, and the lock clicks. Someone has left sheet music on the piano, and a voice crackles from a speaker: 'Caretaker here. These old doors do this sometimes. I’ll help if you get stuck.' Find the way out.",
     escaped: 'The door swings open. Your cab is waiting!',
+    puzzles: [
+      'key-signature',
+      'piano-scales',
+      'violin-strings',
+      'armchair',
+      'puzzle-board',
+      'practice-room-door',
+    ],
+    exit: 'practice-room-door',
   },
   {
     id: 'music-library',
@@ -38,6 +48,7 @@ const rooms = [
     cardImage: musicLibraryCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
   {
     id: 'composers-study',
@@ -47,6 +58,7 @@ const rooms = [
     cardImage: composersStudyCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
   {
     id: 'baroque-room',
@@ -57,6 +69,7 @@ const rooms = [
     cardImage: baroqueRoomCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
   {
     id: 'mozart-room',
@@ -66,6 +79,7 @@ const rooms = [
     cardImage: mozartRoomCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
   {
     id: 'opera-stage',
@@ -75,6 +89,7 @@ const rooms = [
     cardImage: operaStageCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
   {
     id: 'string-workshop',
@@ -84,6 +99,7 @@ const rooms = [
     cardImage: stringWorkshopCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
   {
     id: 'woodwind-workshop',
@@ -93,6 +109,7 @@ const rooms = [
     cardImage: woodwindWorkshopCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
   {
     id: 'concert-hall',
@@ -103,6 +120,7 @@ const rooms = [
     cardImage: concertHallCardImg,
     intro: '',
     escaped: '',
+    puzzles: [],
   },
 ]
 
