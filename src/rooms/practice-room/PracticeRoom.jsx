@@ -2,10 +2,14 @@ import { useState } from 'react'
 import practiceRoomImage from '../../assets/images/rooms/practice-room.webp'
 import PuzzleModal from '../../components/PuzzleModal'
 import Hotspot from '../../components/Hotspot'
+import RoomHeader from '../../components/RoomHeader'
+import rooms from '../../data/rooms'
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle'
 import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle'
 import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle'
 import styles from './PracticeRoom.module.css'
+
+const practiceRoomData = rooms.find((room) => room.id === 'practice-room')
 
 function PracticeRoom() {
   const [activeModal, setActiveModal] = useState(null)
@@ -30,7 +34,8 @@ function PracticeRoom() {
   }
 
   return (
-    <div className={styles.practiceRoom}>
+    <main className={styles.practiceRoom}>
+      <RoomHeader title={practiceRoomData.title} />
       <div className={styles.roomContainer}>
         <img
           src={practiceRoomImage}
@@ -76,7 +81,7 @@ function PracticeRoom() {
       >
         {renderModalContent()}
       </PuzzleModal>
-    </div>
+    </main>
   )
 }
 
