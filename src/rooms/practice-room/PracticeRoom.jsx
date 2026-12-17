@@ -3,7 +3,9 @@ import practiceRoomImage from '../../assets/images/rooms/practice-room.webp'
 import PuzzleModal from '../../components/PuzzleModal'
 import Hotspot from '../../components/Hotspot'
 import RoomHeader from '../../components/RoomHeader'
+import AskCaretaker from '../../components/AskCaretaker'
 import rooms from '../../data/rooms'
+import { useGameProgress } from '../../progress/useGameProgress'
 import PianoScalesPuzzle from './puzzles/PianoScalesPuzzle'
 import KeySignaturePuzzle from './puzzles/KeySignaturePuzzle'
 import ViolinStringsPuzzle from './puzzles/ViolinStringsPuzzle'
@@ -13,13 +15,14 @@ const practiceRoomData = rooms.find((room) => room.id === 'practice-room')
 
 function PracticeRoom() {
   const [activeModal, setActiveModal] = useState(null)
+  const { isSolved, solve } = useGameProgress()
 
   const renderModalContent = () => {
     switch (activeModal) {
       case 'piano':
         return <PianoScalesPuzzle />
       case 'sheet-music':
-        return <KeySignaturePuzzle />
+        return <KeySignaturePuzzle onSolved={() => solve('key-signature')} />
       case 'violin':
         return <ViolinStringsPuzzle />
       default:
@@ -35,7 +38,12 @@ function PracticeRoom() {
 
   return (
     <main className={styles.practiceRoom}>
-      <RoomHeader title={practiceRoomData.title} />
+      <RoomHeader title={practiceRoomData.title}>
+        <AskCaretaker
+          hintSteps={practiceRoomData.hintSteps}
+          isSolved={isSolved}
+        />
+      </RoomHeader>
       <div className={styles.roomContainer}>
         <img
           src={practiceRoomImage}

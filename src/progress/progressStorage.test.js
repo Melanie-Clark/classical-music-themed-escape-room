@@ -71,10 +71,7 @@ describe('loadSolvedPuzzleIds', () => {
       'a non-array solvedPuzzleIds',
       savedProgress({ solvedPuzzleIds: 'key-signature' }),
     ],
-    [
-      'a non-string puzzle ID',
-      savedProgress({ solvedPuzzleIds: [123] }),
-    ],
+    ['a non-string puzzle ID', savedProgress({ solvedPuzzleIds: [123] })],
   ])('starts fresh when the save contains %s', (_label, value) => {
     const storage = createStorage(value)
 

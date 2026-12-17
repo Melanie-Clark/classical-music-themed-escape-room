@@ -21,6 +21,8 @@ describe('rooms', () => {
       expect(room).toHaveProperty('cardImage')
       expect(room).toHaveProperty('puzzles')
       expect(Array.isArray(room.puzzles)).toBe(true)
+      expect(room).toHaveProperty('hintSteps')
+      expect(Array.isArray(room.hintSteps)).toBe(true)
     })
   })
 
@@ -94,5 +96,37 @@ describe('rooms', () => {
     const puzzleIds = rooms.flatMap((room) => room.puzzles)
 
     expect(new Set(puzzleIds).size).toBe(puzzleIds.length)
+  })
+
+  it('should order the Practice Room hint steps along its path', () => {
+    expect(practiceRoom.hintSteps.map((step) => step.puzzleId)).toEqual([
+      'key-signature',
+      'piano-scales',
+      'violin-strings',
+      'armchair',
+      'puzzle-board',
+      'practice-room-door',
+    ])
+  })
+
+  it('should only use a room’s own puzzle IDs in its hint steps', () => {
+    rooms.forEach((room) => {
+      room.hintSteps.forEach((step) => {
+        expect(room.puzzles).toContain(step.puzzleId)
+      })
+    })
+  })
+
+  it('should give every hint step exactly two non-empty hints', () => {
+    rooms.forEach((room) => {
+      room.hintSteps.forEach((step) => {
+        expect(step.hints).toHaveLength(2)
+
+        step.hints.forEach((hint) => {
+          expect(typeof hint).toBe('string')
+          expect(hint.trim()).not.toBe('')
+        })
+      })
+    })
   })
 })

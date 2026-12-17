@@ -39,6 +39,50 @@ const rooms = [
       'practice-room-door',
     ],
     exit: 'practice-room-door',
+    hintSteps: [
+      {
+        puzzleId: 'key-signature',
+        hints: [
+          'Caretaker: Every major key has its own number of sharps or flats.',
+          'Caretaker: A major has three sharps. Count the others, then look for a padlock high up.',
+        ],
+      },
+      {
+        puzzleId: 'piano-scales',
+        hints: [
+          'Caretaker: Those notes on the piano climb step by step, from one C to the next.',
+          'Caretaker: Fill in the gaps, then find the padlock with piano keys on it.',
+        ],
+      },
+      {
+        puzzleId: 'violin-strings',
+        hints: [
+          'Caretaker: Something in the piano bench might help with the violin.',
+          'Caretaker: Start with the thinnest string, and remember A = 1.',
+        ],
+      },
+      {
+        puzzleId: 'armchair',
+        hints: [
+          'Caretaker: Not everything in here is locked away.',
+          'Caretaker: Have you tried sitting down? That armchair looks comfy.',
+        ],
+      },
+      {
+        puzzleId: 'puzzle-board',
+        hints: [
+          'Caretaker: Four pieces make the picture on the wall.',
+          'Caretaker: Pick a piece, then the space it fits.',
+        ],
+      },
+      {
+        puzzleId: 'practice-room-door',
+        hints: [
+          'Caretaker: The picture on the wall is trying to tell you something.',
+          'Caretaker: Read the notes on the stave from left to right.',
+        ],
+      },
+    ],
   },
   {
     id: 'music-library',
@@ -49,6 +93,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
   {
     id: 'composers-study',
@@ -59,6 +104,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
   {
     id: 'baroque-room',
@@ -70,6 +116,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
   {
     id: 'mozart-room',
@@ -80,6 +127,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
   {
     id: 'opera-stage',
@@ -90,6 +138,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
   {
     id: 'string-workshop',
@@ -100,6 +149,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
   {
     id: 'woodwind-workshop',
@@ -110,6 +160,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
   {
     id: 'concert-hall',
@@ -121,6 +172,7 @@ const rooms = [
     intro: '',
     escaped: '',
     puzzles: [],
+    hintSteps: [],
   },
 ]
 

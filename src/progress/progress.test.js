@@ -1,14 +1,14 @@
 import { describe, it, expect } from 'vitest'
 import rooms from '../data/rooms'
-import {
-  getUnlockedRoomIds,
-  isRoomComplete,
-  isRoomUnlocked,
-} from './progress'
+import { getUnlockedRoomIds, isRoomComplete, isRoomUnlocked } from './progress'
 
 const testRooms = [
   { id: 'first', puzzles: ['first-clue', 'first-exit'], exit: 'first-exit' },
-  { id: 'second', puzzles: ['second-clue', 'second-exit'], exit: 'second-exit' },
+  {
+    id: 'second',
+    puzzles: ['second-clue', 'second-exit'],
+    exit: 'second-exit',
+  },
   { id: 'third', puzzles: ['third-clue', 'third-exit'], exit: 'third-exit' },
 ]
 
@@ -73,9 +73,9 @@ describe('getUnlockedRoomIds', () => {
   })
 
   it('does not skip a room whose exit is not solved', () => {
-    expect(getUnlockedRoomIds(testRooms, ['second-exit', 'third-exit'])).toEqual(
-      ['first'],
-    )
+    expect(
+      getUnlockedRoomIds(testRooms, ['second-exit', 'third-exit']),
+    ).toEqual(['first'])
   })
 
   it('stops unlocking when it reaches a room without an exit', () => {
@@ -112,11 +112,11 @@ describe('isRoomUnlocked', () => {
 
   it('returns false for an unknown room ID', () => {
     expect(
-      isRoomUnlocked(
-        testRooms,
-        'not-a-room',
-        ['first-exit', 'second-exit', 'third-exit'],
-      ),
+      isRoomUnlocked(testRooms, 'not-a-room', [
+        'first-exit',
+        'second-exit',
+        'third-exit',
+      ]),
     ).toBe(false)
   })
 
