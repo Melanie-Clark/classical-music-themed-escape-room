@@ -47,6 +47,28 @@
   box-shadow: var(--shadow-card-hover);
 }
 
+/* Locked Room Cards */
+.room-card-locked {
+  cursor: default;
+}
+
+.room-card-locked:hover,
+.room-card-locked:focus-within {
+  transform: none;
+  box-shadow: var(--shadow-card);
+}
+
+.room-card-locked img {
+  filter: grayscale(0.7);
+  opacity: 0.75;
+}
+
+.room-card-locked .enter-room-btn {
+  background-color: #4a4a4a;
+  color: #f0f0f0;
+  cursor: default;
+}
+
 /* Room Images */
 .room-card img {
   width: 100%;

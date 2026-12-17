@@ -8,11 +8,11 @@ function HomePage() {
 
       <p>
         Tonight is your big concert. You've come to the old conservatory early
-        to warm up, but the building has other ideas. One by one, its rooms
-        lock you in, and only a real musician can find the way out. Make it
-        through all nine rooms to reach the Concert Hall before the curtain
-        goes up. The old caretaker can't open the doors either, but he'll help
-        you over the speaker when you're stuck.
+        to warm up, but the building has other ideas. One by one, its rooms lock
+        you in, and only a real musician can find the way out. Make it through
+        all nine rooms to reach the Concert Hall before the curtain goes up. The
+        old caretaker can't open the doors either, but he'll help you over the
+        speaker when you're stuck.
       </p>
 
       <Link to="/rooms" id="enter-btn">
