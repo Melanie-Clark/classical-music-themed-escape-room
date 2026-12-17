@@ -4,6 +4,16 @@ Thanks for wanting to help with the Classical Music Themed Escape Room! 🎻
 
 ## Finding something to work on
 
+Before choosing an issue, check the [Project Roadmap](ROADMAP.md) to understand the development stages and what the game needs next.
+
+The project is being developed in three stages:
+
+- **MVP1:** Complete the Practice Room so it is playable from start to finish. Contributors are encouraged to look for MVP1 issues first.
+- **MVP2:** Build the other eight rooms and improve the game's design and polish.
+- **MVP3:** Add extras and nice-to-have features.
+
+Each stage uses MoSCoW priority labels. Must-have issues should be prioritised first, followed by should-have and could-have issues.
+
 - New to the project? Look for issues labelled [`good first issue`](https://github.com/hannahro15/classical-music-themed-escape-room/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). They're small, self-contained tasks that are a good place to start.
 - Want something bigger? Issues labelled [`help wanted`](https://github.com/hannahro15/classical-music-themed-escape-room/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) are ones I'd especially welcome help with.
 - Check the [project board](https://github.com/users/hannahro15/projects/17) to see what's already in progress.
@@ -15,46 +25,61 @@ Thanks for wanting to help with the Classical Music Themed Escape Room! 🎻
 You'll need [Node.js](https://nodejs.org/) v20.19+ or v22.12+.
 
 1. Fork this repository, then clone your fork:
+
    ```bash
    git clone https://github.com/<your-username>/classical-music-themed-escape-room.git
    cd classical-music-themed-escape-room
    ```
+
 2. Install the dependencies:
+
    ```bash
    npm install
    ```
+
    Please use npm rather than yarn or pnpm, so `package-lock.json` stays the only lockfile.
+
 3. Start the development server:
+
    ```bash
    npm run dev
    ```
+
    Then open [http://localhost:5173/classical-music-themed-escape-room/](http://localhost:5173/classical-music-themed-escape-room/) in your browser.
 
 ## Making a change
 
 1. Make sure your fork has the latest changes. On your fork's GitHub page, click **Sync fork** → **Update branch**, then pull them down:
+
    ```bash
    git switch main
    git pull
    ```
+
 2. Create a branch from `main`:
+
    ```bash
    git switch -c short-description-of-change
    ```
+
 3. Keep each pull request to one issue, and keep it small.
 4. If you add or change a puzzle, double-check the music theory (note names, key signatures, clefs) before opening a pull request.
 5. Check your change works on a phone-sized screen and using only a keyboard.
 6. Write short commit messages in the present tense, for example `Add a footer with the image credit`.
 7. Run Prettier before opening a pull request:
+
    ```bash
    npm run format
    ```
+
 8. Before you open a pull request, make sure all of these pass:
+
    ```bash
    npm run lint
    npm run build
    npm run test:run
    ```
+
 9. Open a pull request and write `Closes #<issue number>` in the description. If your change affects how the game looks, add a screenshot.
 10. Add your name, with a link to your GitHub profile, to the bottom of [CONTRIBUTORS.md](CONTRIBUTORS.md) in your pull request. If you helped without a pull request, for example by checking a puzzle or reporting a bug, I'll add you myself.
 
