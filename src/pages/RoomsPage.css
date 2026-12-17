@@ -20,6 +20,7 @@
 
 /* Individual Room Cards */
 .room-card {
+  /* Keep this matched with .modalContent; #94 will replace both with --color-surface. */
   background-color: #d8ad80;
   border-radius: var(--radius-lg);
   padding: var(--space-3);
