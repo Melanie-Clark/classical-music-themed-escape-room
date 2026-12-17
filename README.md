@@ -49,14 +49,14 @@ Then open http://localhost:5173/classical-music-themed-escape-room/ in your brow
 
 ### Scripts
 
-| Command | Description |
-| --- | --- |
-| `npm run lint` | Check code for linting errors and coding standard violations |
-| `npm run format` | Automatically formats code according to the project's formatting rules |
+| Command                | Description                                                                                       |
+| ---------------------- | ------------------------------------------------------------------------------------------------- |
+| `npm run lint`         | Check code for linting errors and coding standard violations                                      |
+| `npm run format`       | Automatically formats code according to the project's formatting rules                            |
 | `npm run format:check` | Check whether code formatting complies with the project's formatting rules without making changes |
-| `npm run build` | Build the application and check for compilation errors |
-| `npm run preview` | Run a local preview of the production build |
-| `npm test` | Run tests in watch mode |
+| `npm run build`        | Build the application and check for compilation errors                                            |
+| `npm run preview`      | Run a local preview of the production build                                                       |
+| `npm test`             | Run tests in watch mode                                                                           |
 
 ### Deploying
 
@@ -75,20 +75,39 @@ Commit your changes first. The deploy stops with "Commit your changes before dep
   - `components/` - Reusable UI components
   - `data/` - Room data
   - `pages/` - `HomePage.jsx` and `RoomsPage.jsx` with stylesheets
-  - `rooms/` - Individual rooms and their puzzles
+  - `rooms/` - Individual room folders, each containing its room component, stylesheet, and a `puzzles/` folder for its puzzles
 - `public/` - Static files
 
 ## Adding a Room
 
-Each room should keep its CSS scoped to that room using CSS Modules. This prevents styles from one room affecting other rooms.
+Each room should have its own folder inside `src/rooms/`. The folder name must match the room's ID defined in `src/data/rooms.js`.
+
+For example, the `practice-room` folder contains the room component, its CSS Module stylesheet, and all its puzzle components:
+
+```text
+src/rooms/practice-room/
+  PracticeRoom.jsx
+  PracticeRoom.module.css
+  puzzles/
+    KeySignaturePuzzle.jsx
+    KeySignaturePuzzle.module.css
+    PianoScalesPuzzle.jsx
+    PianoScalesPuzzle.module.css
+    ViolinStringsPuzzle.jsx
+    ViolinStringsPuzzle.module.css
+```
 
 Follow these conventions when adding a new room:
 
-1. Create a CSS Module stylesheet using the `.module.css` extension.
-2. Import the stylesheet into the corresponding JSX file.
-3. Use the imported `styles` object for class names instead of regular global CSS class names.
-4. Apply the same convention to the room's puzzle components and their stylesheets.
-5. Avoid global CSS selectors in room-specific stylesheets.
+1. Name the room folder after its ID in `src/data/rooms.js` (for example, `mozart-room/`).
+2. Name the room component and stylesheet using PascalCase, based on the room name (for example, `MozartRoom.jsx` and `MozartRoom.module.css`).
+3. Place all puzzle components inside the room's `puzzles/` folder.
+4. Give each puzzle a PascalCase name ending in `Puzzle`, with its `.jsx` and `.module.css` files side by side (for example, `KeySignaturePuzzle.jsx` and `KeySignaturePuzzle.module.css`).
+5. Create the `puzzles/` folder when adding the first puzzle. Empty folders are not tracked by Git.
+6. Use CSS Modules to keep styles scoped to each room and puzzle.
+7. Import the stylesheet into the corresponding JSX file.
+8. Use the imported `styles` object for class names instead of regular global CSS class names.
+9. Avoid global CSS selectors in room-specific and puzzle-specific stylesheets.
 
 ### CSS Modules Example
 
