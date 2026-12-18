@@ -54,7 +54,8 @@ function PracticeRoom() {
 
         <Hotspot
           label="Open piano scales puzzle"
-          top={52.25}
+          anchor="top"
+          top={50.5}
           left={56}
           width={30}
           height={3.5}
@@ -64,7 +65,8 @@ function PracticeRoom() {
 
         <Hotspot
           label="Open key signature puzzle"
-          top={44}
+          anchor="bottom"
+          top={50}
           left={59.75}
           width={13.5}
           height={12}
