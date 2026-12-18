@@ -57,6 +57,7 @@ Then open http://localhost:5173/classical-music-themed-escape-room/ in your brow
 | `npm run build`        | Build the application and check for compilation errors                                            |
 | `npm run preview`      | Run a local preview of the production build                                                       |
 | `npm test`             | Run tests in watch mode                                                                           |
+| `npm run test:run`     | Run the tests once and exit (use this before opening a pull request)                              |
 
 ### Deploying
 
