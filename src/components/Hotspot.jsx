@@ -1,10 +1,10 @@
 import styles from './Hotspot.module.css'
 
-function Hotspot({ label, top, left, width, height, shape, onClick }) {
+function Hotspot({ label, top, left, width, height, shape, anchor, onClick }) {
   return (
     <button
       type="button"
-      className={`${styles.hotspot} ${
+      className={`${styles.hotspot} ${anchor ? styles[anchor] : ''} ${
         shape === 'rounded-rectangle' ? styles.roundedRectangle : ''
       }`}
       style={{
