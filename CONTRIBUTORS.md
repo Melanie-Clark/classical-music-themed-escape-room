@@ -20,3 +20,6 @@ Thank you to everyone who has helped build the Classical Music Themed Escape Roo
 16. [lutchh](https://github.com/lutchh)
 17. [piyushh62](https://github.com/piyushh62)
 18. [mahdi-taghi](https://github.com/mahdi-taghi)
+19. [Error-bit-a11y](https://github.com/Error-bit-a11y)
+20. [sapeyasapeya-create](https://github.com/sapeyasapeya-create)
+21. [Valexander7 ](https://github.com/Valexander7)
