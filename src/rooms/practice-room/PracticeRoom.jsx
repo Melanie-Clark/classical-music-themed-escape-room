@@ -31,9 +31,9 @@ function PracticeRoom() {
   }
 
   const modalTitles = {
-    piano: 'Piano Scales',
-    'sheet-music': 'Key Signature',
-    violin: 'Violin Strings',
+    piano: 'Piano',
+    'sheet-music': 'Sheet Music',
+    violin: 'Violin',
   }
 
   return (
@@ -53,7 +53,7 @@ function PracticeRoom() {
         />
 
         <Hotspot
-          label="Open piano scales puzzle"
+          label="Piano"
           anchor="top"
           top={50.5}
           left={56}
@@ -64,7 +64,7 @@ function PracticeRoom() {
         />
 
         <Hotspot
-          label="Open key signature puzzle"
+          label="Sheet Music"
           anchor="bottom"
           top={50}
           left={59.75}
@@ -74,7 +74,7 @@ function PracticeRoom() {
         />
 
         <Hotspot
-          label="Open violin strings puzzle"
+          label="Violin"
           top={67}
           left={85}
           width={10}
@@ -85,7 +85,7 @@ function PracticeRoom() {
       </div>
 
       <PuzzleModal
-        title={modalTitles[activeModal]}
+        label={modalTitles[activeModal]}
         open={Boolean(activeModal)}
         onClose={() => setActiveModal(null)}
       >
