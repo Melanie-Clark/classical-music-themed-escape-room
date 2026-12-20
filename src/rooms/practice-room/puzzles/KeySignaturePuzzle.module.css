@@ -15,11 +15,6 @@
   letter-spacing: 0.02em;
 }
 
-.hint {
-  font-size: 0.95rem;
-  color: #666;
-}
-
 .padlock {
   box-sizing: border-box;
   width: min(100%, 320px);

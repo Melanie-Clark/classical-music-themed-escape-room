@@ -69,7 +69,6 @@ function KeySignaturePuzzle({ onSolved = () => {} }) {
     <div className={styles.keySignaturePuzzle}>
       <div className={styles.clue}>
         <p className={styles.keys}>A major · B♭ major · B major · C major</p>
-        <p className={styles.hint}>Count the sharps or flats.</p>
       </div>
 
       <form onSubmit={handleSubmit}>
