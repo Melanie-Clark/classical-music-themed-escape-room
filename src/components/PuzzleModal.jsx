@@ -1,6 +1,6 @@
 import styles from './PuzzleModal.module.css'
 
-function PuzzleModal({ title, open, onClose, children }) {
+function PuzzleModal({ label, open, onClose, children }) {
   if (!open) {
     return null
   }
@@ -9,11 +9,12 @@ function PuzzleModal({ title, open, onClose, children }) {
     <div className={styles.modalOverlay} onClick={onClose}>
       <div
         className={styles.modalContent}
+        aria-label={label}
+        role="dialog"
+        aria-modal="true"
         onClick={(event) => event.stopPropagation()}
       >
         <div className={styles.modalHeader}>
-          <h2>{title}</h2>
-
           <button
             type="button"
             className={styles.closeButton}
