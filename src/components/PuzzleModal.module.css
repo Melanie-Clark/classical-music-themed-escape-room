@@ -81,6 +81,10 @@
   overflow: auto;
 }
 
+.small {
+  min-height: 0;
+}
+
 @media (max-width: 768px) {
   .modalContent {
     max-width: 90%;
