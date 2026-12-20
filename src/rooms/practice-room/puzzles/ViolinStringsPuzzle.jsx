@@ -24,7 +24,6 @@ function ViolinStringsPuzzle() {
         <div className={styles.violinTailpiece}></div>
         <div className={styles.violinChinrest}></div>
       </div>
-      E A D G
     </div>
   )
 }

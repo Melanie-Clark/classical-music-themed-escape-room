@@ -250,24 +250,30 @@
   z-index: 13;
 }
 
+/* G */
 .string1 {
   transform: translateX(-14px);
-  background: #e0e0e0;
+  background: #b89968;
+  width: 2px;
 }
 
+/* D */
 .string2 {
   transform: translateX(-5px);
+  background: #c9a779;
+  width: 2px;
+}
+
+/* A */
+.string3 {
+  transform: translateX(5px);
   background: #d0d0d0;
 }
 
-.string3 {
-  transform: translateX(5px);
-  background: #c9a779;
-}
-
+/* E */
 .string4 {
   transform: translateX(14px);
-  background: #b89968;
+  background: #e0e0e0;
 }
 
 .violinString::after {
