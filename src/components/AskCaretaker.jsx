@@ -39,7 +39,7 @@ function AskCaretaker({ hintSteps = [], isSolved }) {
       >
         <p className={styles.hint}>
           {currentHint?.replace(/^Caretaker:\s*/, '')}
-      </p>
+        </p>
       </PuzzleModal>
     </>
   )

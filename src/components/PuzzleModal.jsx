@@ -1,6 +1,13 @@
 import styles from './PuzzleModal.module.css'
 
-function PuzzleModal({ label, open, onClose, children, closeLabel="Close puzzle", size }) {
+function PuzzleModal({
+  label,
+  open,
+  onClose,
+  children,
+  closeLabel = 'Close puzzle',
+  size,
+}) {
   if (!open) {
     return null
   }
@@ -25,7 +32,15 @@ function PuzzleModal({ label, open, onClose, children, closeLabel="Close puzzle"
           </button>
         </div>
 
-        <div className={styles.modalBody}>{children}</div>
+        <div
+          className={
+            size === 'small'
+              ? `${styles.modalBody} ${styles.small}`
+              : styles.modalBody
+          }
+        >
+          {children}
+        </div>
       </div>
     </div>
   )
