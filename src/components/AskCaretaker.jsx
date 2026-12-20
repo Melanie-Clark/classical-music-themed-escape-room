@@ -31,11 +31,15 @@ function AskCaretaker({ hintSteps = [], isSolved }) {
       </button>
 
       <PuzzleModal
-        title="Caretaker"
+        label="Caretaker"
         open={currentHint !== null}
         onClose={() => setCurrentHint(null)}
+        closeLabel="Close hint"
+        size="small"
       >
-        <p className={styles.hint}>{currentHint}</p>
+        <p className={styles.hint}>
+          {currentHint?.replace(/^Caretaker:\s*/, '')}
+      </p>
       </PuzzleModal>
     </>
   )
