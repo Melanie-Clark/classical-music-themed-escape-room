@@ -2,6 +2,9 @@
 
 Thanks for wanting to help with the Classical Music Themed Escape Room! 🎻
 
+> [!IMPORTANT]
+> Please wait until an issue is assigned to you before you start working on it or open a pull request. Comment on the issue to say you'd like to take it, and I'll assign it to you. This stops two people working on the same thing.
+
 ## Finding something to work on
 
 Before choosing an issue, check the [Project Roadmap](ROADMAP.md) to understand the development stages and what the game needs next.
@@ -17,7 +20,7 @@ Each stage uses MoSCoW priority labels. Must-have issues should be prioritised f
 - New to the project? Look for issues labelled [`good first issue`](https://github.com/hannahro15/classical-music-themed-escape-room/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). They're small, self-contained tasks that are a good place to start.
 - Want something bigger? Issues labelled [`help wanted`](https://github.com/hannahro15/classical-music-themed-escape-room/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) are ones I'd especially welcome help with.
 - Check the [project board](https://github.com/users/hannahro15/projects/17) to see what's already in progress.
-- Comment on the issue to say you'd like to work on it, and wait for a reply before you start, so two people don't work on the same thing.
+- Comment on the issue to say you'd like to work on it, and wait for me to assign it to you before you start, so two people don't work on the same thing. If you haven't opened a pull request within 2 weeks of being assigned, I'll unassign the issue so someone else can pick it up. Just comment again if you'd like it back. For a very small fix, like a typo, you can open a pull request without being assigned if nobody else has the issue, but I'd still rather you ask first.
 - Found a bug or have an idea that isn't in the [issues](https://github.com/hannahro15/classical-music-themed-escape-room/issues) yet? You're welcome to [open a new issue](https://github.com/hannahro15/classical-music-themed-escape-room/issues/new). Please check the existing issues first so it isn't a duplicate, and wait for a reply before you write any code, so we can agree on the approach.
 
 ## Setting up
@@ -62,7 +65,7 @@ You'll need [Node.js](https://nodejs.org/) v20.19+ or v22.12+.
    git switch -c short-description-of-change
    ```
 
-3. Keep each pull request to one issue, and keep it small.
+3. Keep each pull request to one issue that's been assigned to you, and keep it small.
 4. If you add or change a puzzle, double-check the music theory (note names, key signatures, clefs) before opening a pull request.
 5. Check your change works on a phone-sized screen and using only a keyboard.
 6. Write short commit messages in the present tense, for example `Add a footer with the image credit`.
