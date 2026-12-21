@@ -3,7 +3,11 @@ import styles from './ViolinStringsPuzzle.module.css'
 function ViolinStringsPuzzle() {
   return (
     <div className={styles.violinStringsPuzzle}>
-      <div className={styles.violinContainer}>
+      <div
+        className={styles.violinContainer}
+        role="img"
+        aria-label="A violin with thicker strings on the left and thinner strings on the right"
+      >
         <div className={styles.violinScroll}></div>
         <div className={styles.violinNeck}></div>
         <div className={styles.violinFingerboard}></div>
