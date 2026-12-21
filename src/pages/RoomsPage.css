@@ -104,7 +104,7 @@
 }
 
 /* Page Title */
-h1 {
+.rooms-grid-container h1 {
   text-align: center;
   color: white;
   margin: var(--space-3) 0;
@@ -126,10 +126,6 @@ h1 {
 
   .room-card img {
     height: 150px;
-  }
-
-  h2 {
-    font-size: 1.5rem;
   }
 }
 
