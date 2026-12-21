@@ -244,7 +244,6 @@
   position: absolute;
   top: 25px;
   left: 50%;
-  width: 1.5px;
   height: 255px;
   background: #c0c0c0;
   z-index: 13;
@@ -254,26 +253,28 @@
 .string1 {
   transform: translateX(-14px);
   background: #b89968;
-  width: 2px;
+  width: 3px;
 }
 
 /* D */
 .string2 {
   transform: translateX(-5px);
   background: #c9a779;
-  width: 2px;
+  width: 2.5px;
 }
 
 /* A */
 .string3 {
   transform: translateX(5px);
   background: #d0d0d0;
+  width: 2px;
 }
 
 /* E */
 .string4 {
   transform: translateX(14px);
   background: #e0e0e0;
+  width: 1.5px;
 }
 
 .violinString::after {
