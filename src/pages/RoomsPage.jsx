@@ -4,7 +4,10 @@ import rooms from '../data/rooms.js'
 import { useGameProgress } from '../progress/useGameProgress'
 
 function RoomsPage() {
-  const { isRoomUnlocked } = useGameProgress()
+  const { isRoomUnlocked, isSolved } = useGameProgress()
+  const upNextRoom = rooms.find(
+    (room) => isRoomUnlocked(room.id) && !(room.exit && isSolved(room.exit)),
+  )
 
   return (
     <main className="rooms-grid-container">
@@ -12,15 +15,19 @@ function RoomsPage() {
       <div className="rooms-grid">
         {rooms.map((room, index) => {
           const unlocked = isRoomUnlocked(room.id)
+          const isUpNext = room.id === upNextRoom?.id
           const cardContent = (
             <>
-              <img
-                src={room.cardImage}
-                alt=""
-                loading={index < 3 ? 'eager' : 'lazy'}
-                width="600"
-                height="600"
-              />
+              <div className="room-card-image">
+                {isUpNext && <span className="up-next-badge">Up next</span>}
+                <img
+                  src={room.cardImage}
+                  alt=""
+                  loading={index < 3 ? 'eager' : 'lazy'}
+                  width="600"
+                  height="600"
+                />
+              </div>
               <h2>{room.title}</h2>
               <p id={`${room.id}-description`}>{room.description}</p>
               {unlocked ? (
@@ -36,9 +43,13 @@ function RoomsPage() {
           return unlocked ? (
             <Link
               to={`/rooms/${room.id}`}
-              className="room-card"
+              className={`room-card${isUpNext ? ' room-card-up-next' : ''}`}
               key={room.id}
-              aria-label={`Enter ${room.title}`}
+              aria-label={
+                isUpNext
+                  ? `Enter ${room.title}, Up next`
+                  : `Enter ${room.title}`
+              }
               aria-describedby={`${room.id}-description`}
             >
               {cardContent}
