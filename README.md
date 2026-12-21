@@ -69,6 +69,11 @@ npm run deploy
 
 Commit your changes first. The deploy stops with "Commit your changes before deploying" if there are uncommitted changes, so the live site always matches a commit.
 
+GitHub Pages serves `public/404.html` for deep links. It redirects to the app
+base, where `index.html` restores the original URL before the router starts.
+If the deployment base changes, update the Vite base, the redirect's
+`pathSegmentsToKeep`, and its fallback home-page link together.
+
 ## Project Structure
 
 - `src/` - React components, styles, and assets
