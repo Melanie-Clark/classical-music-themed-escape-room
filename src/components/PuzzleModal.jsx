@@ -1,3 +1,4 @@
+import { useRef } from 'react'
 import styles from './PuzzleModal.module.css'
 
 function PuzzleModal({
@@ -8,18 +9,29 @@ function PuzzleModal({
   closeLabel = 'Close puzzle',
   size,
 }) {
+  const startedOnOverlay = useRef(false)
+
   if (!open) {
     return null
   }
 
   return (
-    <div className={styles.modalOverlay} onClick={onClose}>
+    <div
+      className={styles.modalOverlay}
+      onPointerDown={(event) => {
+        startedOnOverlay.current = event.target === event.currentTarget
+      }}
+      onClick={(event) => {
+        if (startedOnOverlay.current && event.target === event.currentTarget) {
+          onClose()
+        }
+      }}
+    >
       <div
         className={styles.modalContent}
         aria-label={label}
         role="dialog"
         aria-modal="true"
-        onClick={(event) => event.stopPropagation()}
       >
         <div className={styles.modalHeader}>
           <button
