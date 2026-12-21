@@ -36,6 +36,11 @@ function PracticeRoom() {
     violin: 'Violin',
   }
 
+  const roomAltText =
+    'A music practice room with a piano, open sheet music, a cushioned piano stool, ' +
+    'a violin on a stand, an armchair, a tall plant in the corner, ' +
+    'acoustic panels on the walls and sheet music scattered on the floor around a set of headphones.'
+
   return (
     <main className={styles.practiceRoom}>
       <RoomHeader title={practiceRoomData.title}>
@@ -45,12 +50,7 @@ function PracticeRoom() {
         />
       </RoomHeader>
       <div className={styles.roomContainer}>
-        <img
-          src={practiceRoomImage}
-          alt="A music practice room with a piano, open sheet music, a cushioned piano stool, a violin on a stand, an armchair, 
-          a tall plant in the corner, acoustic panels on the walls and sheet music scattered on the floor around a set of headphones."
-          draggable={false}
-        />
+        <img src={practiceRoomImage} alt={roomAltText} draggable={false} />
 
         <Hotspot
           label="Piano"
