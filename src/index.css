@@ -26,7 +26,7 @@
 }
 
 /* See issue #94: Define the colour palette as CSS variables */
-.body {
-  .background-color: #1b1412;
-  .text-color: #2b1d16;
+body {
+  background-color: #1b1412;
+  color: #2b1d16;
 }
