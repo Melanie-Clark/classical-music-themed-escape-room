@@ -15,9 +15,12 @@
   --space-5: 2.5rem;
 
   /* Border radius */
-  --radius-sm: 8px; /* buttons */
-  --radius-lg: 16px; /* cards, modals */
-  --radius-round: 50%; /* circular elements */
+  --radius-sm: 8px;
+  /* buttons */
+  --radius-lg: 16px;
+  /* cards, modals */
+  --radius-round: 50%;
+  /* circular elements */
 
   /* Shadows */
   --shadow-card: 0 4px 8px rgba(0, 0, 0, 0.2);
@@ -28,7 +31,7 @@
 /* See issue #94: Define the colour palette as CSS variables */
 body {
   background-color: #1b1412;
-  color: #2b1d16;
+  color: #f8f1e3;
   font-family:
     system-ui,
     -apple-system,
