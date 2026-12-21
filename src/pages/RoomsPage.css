@@ -37,7 +37,11 @@
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
-  border: 2px solid transparent;
+  border: 3px solid transparent;
+}
+
+.room-card-up-next {
+  border-color: #d4a73a;
 }
 
 /* Hover and Keyboard Focus Effects */
@@ -70,12 +74,32 @@
 }
 
 /* Room Images */
+.room-card-image {
+  position: relative;
+  margin-bottom: var(--space-3);
+}
+
+.up-next-badge {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: 1;
+  padding: var(--space-1) var(--space-2);
+  border-radius: 999px;
+  background-color: #d4a73a;
+  color: #1b1412;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
 .room-card img {
+  display: block;
   width: 100%;
   height: 200px;
   object-fit: cover;
   border-radius: var(--radius-lg);
-  margin-bottom: var(--space-3);
 }
 
 /* Room Titles */
