@@ -28,6 +28,7 @@ function RoomsPage() {
                   height="600"
                 />
               </div>
+              <p className='room-card-level'>Level {index + 1}</p>
               <h2>{room.title}</h2>
               <p id={`${room.id}-description`}>{room.description}</p>
               {unlocked ? (

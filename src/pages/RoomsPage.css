@@ -98,6 +98,22 @@
   border-radius: var(--radius-lg);
 }
 
+/* Room Level Labels */
+.room-card-level {
+  color: #7a3b12;
+  font-size: 0.8rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: var(--space-2) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+/* Locked Room Level Labels */
+.room-card-locked .room-card-level {
+  color: #60300f;
+}
+
 /* Room Titles */
 .room-card h2 {
   margin: var(--space-2) 0;
@@ -112,7 +128,7 @@
   font-size: 0.9rem;
   line-height: 1.4;
   margin: 0;
-  flex-grow: 1;
+  flex-grow: 0;
 }
 
 /* Enter Room Button */
