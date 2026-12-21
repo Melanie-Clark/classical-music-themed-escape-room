@@ -21,6 +21,15 @@ function PuzzleModal({
       onPointerDown={(event) => {
         startedOnOverlay.current = event.target === event.currentTarget
       }}
+      onPointerUp={(event) => {
+        const endedOnOverlay = event.target === event.currentTarget
+
+        if (startedOnOverlay.current && endedOnOverlay) {
+          onClose()
+        }
+
+        startedOnOverlay.current = false
+      }}
       onClick={(event) => {
         if (startedOnOverlay.current && event.target === event.currentTarget) {
           onClose()
