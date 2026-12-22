@@ -15,12 +15,9 @@
   --space-5: 2.5rem;
 
   /* Border radius */
-  --radius-sm: 8px;
-  /* buttons */
-  --radius-lg: 16px;
-  /* cards, modals */
-  --radius-round: 50%;
-  /* circular elements */
+  --radius-sm: 8px; /* buttons */
+  --radius-lg: 16px; /* cards, modals */
+  --radius-round: 50%; /* circular elements */
 
   /* Shadows */
   --shadow-card: 0 4px 8px rgba(0, 0, 0, 0.2);
