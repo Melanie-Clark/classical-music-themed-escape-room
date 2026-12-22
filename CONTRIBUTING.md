@@ -59,7 +59,7 @@ You'll need [Node.js](https://nodejs.org/) v20.19+ or v22.12+.
    git pull
    ```
 
-2. Create a branch from `main`:
+2. Start a new branch from an up-to-date `main` for every issue, and don't reuse an old one:
 
    ```bash
    git switch -c short-description-of-change
@@ -84,7 +84,19 @@ You'll need [Node.js](https://nodejs.org/) v20.19+ or v22.12+.
    ```
 
 9. Open a pull request and write `Closes #<issue number>` in the description. If your change affects how the game looks, add a screenshot.
-10. Add your name, with a link to your GitHub profile, to the bottom of [CONTRIBUTORS.md](CONTRIBUTORS.md) in your pull request. If you helped without a pull request, for example by checking a puzzle or reporting a bug, I'll add you myself.
+10. Everyone whose pull request is merged is added to [CONTRIBUTORS.md](CONTRIBUTORS.md) by the maintainer, in batches, so please don't add your own name. If your pull request was merged more than two weeks ago and you're still not on the list, comment on your pull request and I'll add you.
+
+11. While your pull request is open, GitHub may say your branch is out of date or has conflicts. If so, sync your fork again (see step 1), then merge `main` into your branch and push:
+
+    ```bash
+    git switch main
+    git pull
+    git switch your-branch
+    git merge main
+    git push
+    ```
+
+    When GitHub shows an **Update branch** button on your pull request, it does the same thing.
 
 ## Images, audio and fonts
 
