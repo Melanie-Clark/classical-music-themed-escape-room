@@ -5,6 +5,7 @@ import RoomsPage from './pages/RoomsPage.jsx'
 import PracticeRoom from './rooms/practice-room/PracticeRoom.jsx'
 import ComingSoon from './components/ComingSoon.jsx'
 import RoomGuard from './components/RoomGuard.jsx'
+import NotFound from './components/NotFound.jsx'
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
           </RoomGuard>
         }
       />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   )
 }
