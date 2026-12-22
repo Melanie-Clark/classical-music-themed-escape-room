@@ -1,0 +1,112 @@
+.notFoundPage {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: clamp(var(--space-3), 6vw, var(--space-5));
+  background:
+    radial-gradient(
+      circle at 20% 15%,
+      rgba(139, 69, 19, 0.32),
+      transparent 34rem
+    ),
+    linear-gradient(145deg, #120d0c, #251815 54%, #100c0b);
+}
+
+.notFoundCard {
+  width: min(100%, 42rem);
+  padding: clamp(var(--space-4), 6vw, 4rem);
+  overflow: hidden;
+  text-align: center;
+  background: rgba(36, 36, 36, 0.94);
+  border: 1px solid rgba(240, 192, 138, 0.52);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-modal);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-4);
+  color: #f0c08a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.staff {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(var(--space-3), 5vw, var(--space-5));
+  height: calc(3rem + 1px);
+  margin: 0 0 var(--space-4);
+  color: #f0c08a;
+  font-size: clamp(2rem, 7vw, 3rem);
+  line-height: 1;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(240, 192, 138, 0.24) 1px,
+    transparent 1px
+  );
+  background-size: 100% 0.75rem;
+}
+
+.staff span:nth-child(2) {
+  transform: translateY(-0.7rem);
+}
+
+.title {
+  text-wrap: balance;
+  margin: 0 0 var(--space-3);
+  color: #f0c08a;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2rem, 7vw, 3.75rem);
+  line-height: 1.08;
+}
+
+.message {
+  max-width: 34rem;
+  margin: 0 auto var(--space-4);
+  color: #e0c4a5;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  color: #f8f1e3;
+  font-weight: 700;
+  text-decoration-line: underline;
+  text-decoration-color: #f0c08a;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+.link:hover {
+  color: #f0c08a;
+}
+
+.link:focus-visible {
+  outline: 3px solid #f0c08a;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+@media (max-width: 375px) {
+  .notFoundCard {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .links {
+    align-items: center;
+    flex-direction: column;
+  }
+}
