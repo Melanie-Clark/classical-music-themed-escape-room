@@ -1,3 +1,4 @@
+
 /* Rooms Grid Container */
 .rooms-grid-container {
   background-color: black;
@@ -99,8 +100,8 @@
 }
 
 /* Room Level Labels */
-.room-card-level {
-  color: #7a3b12;
+.room-card p.room-card-level {
+  color: #5e2c0c;
   font-size: 0.8rem;
   font-weight: bold;
   line-height: 1.2;
@@ -110,7 +111,7 @@
 }
 
 /* Locked Room Level Labels */
-.room-card-locked .room-card-level {
+.room-card-locked p.room-card-level {
   color: #60300f;
 }
 
