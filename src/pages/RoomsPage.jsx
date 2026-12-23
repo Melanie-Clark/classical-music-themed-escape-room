@@ -35,10 +35,15 @@ function RoomsPage() {
               <p id={`${room.id}-description`}>{room.description}</p>
               {unlocked ? (
                 <span className="enter-room-btn" aria-hidden="true">
-                  Click here to enter
+                  Enter
                 </span>
               ) : (
-                <span className="enter-room-btn">Locked</span>
+                <span className="enter-room-btn">
+                  <span aria-hidden="true">🔒</span> Locked
+                </span>
+              )}
+              {room.exit && isSolved(room.exit) && (
+                <span className="room-card-status">✓ Escaped</span>
               )}
             </>
           )
@@ -51,7 +56,9 @@ function RoomsPage() {
               aria-label={
                 isUpNext
                   ? `Enter ${room.title}, Up next`
-                  : `Enter ${room.title}`
+                  : room.exit && isSolved(room.exit)
+                    ? `Enter ${room.title}, Escaped`
+                    : `Enter ${room.title}`
               }
               aria-describedby={`${room.id}-description`}
             >
