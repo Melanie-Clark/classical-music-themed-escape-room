@@ -18,6 +18,7 @@ function RoomsPage() {
         {rooms.map((room, index) => {
           const unlocked = isRoomUnlocked(room.id)
           const isUpNext = room.id === upNextRoom?.id
+          const escaped = room.exit ? isSolved(room.exit) : false
           const cardContent = (
             <>
               <div className="room-card-image">
@@ -33,17 +34,18 @@ function RoomsPage() {
               <p className="room-card-level">Level {index + 1}</p>
               <h2>{room.title}</h2>
               <p id={`${room.id}-description`}>{room.description}</p>
-              {unlocked ? (
-                <span className="enter-room-btn" aria-hidden="true">
-                  Enter
-                </span>
-              ) : (
+              {!unlocked ? (
                 <span className="enter-room-btn">
                   <span aria-hidden="true">🔒</span> Locked
                 </span>
-              )}
-              {room.exit && isSolved(room.exit) && (
-                <span className="room-card-status">✓ Escaped</span>
+              ) : escaped ? (
+                <span className="enter-room-btn">
+                  <span aria-hidden="true">✔️</span> Escaped
+                </span>
+              ) : (
+                <span className="enter-room-btn">
+                  Enter <span aria-hidden="true">➡️</span>
+                </span>
               )}
             </>
           )
@@ -56,8 +58,8 @@ function RoomsPage() {
               aria-label={
                 isUpNext
                   ? `Enter ${room.title}, Up next`
-                  : room.exit && isSolved(room.exit)
-                    ? `Enter ${room.title}, Escaped`
+                  : escaped
+                    ? `${room.title}, Escaped`
                     : `Enter ${room.title}`
               }
               aria-describedby={`${room.id}-description`}
@@ -65,7 +67,7 @@ function RoomsPage() {
               {cardContent}
             </Link>
           ) : (
-            <div className="room-card room-card-locked" key={room.id}>
+            <div className="room-card room-card-locked" key={room.id} role="group" aria-label={`${room.title}, Locked`}>
               {cardContent}
             </div>
           )
