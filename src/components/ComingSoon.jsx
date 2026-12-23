@@ -1,9 +1,12 @@
 import { Link, useParams } from 'react-router'
 import rooms from '../data/rooms'
+import { useGameProgress } from '../progress/useGameProgress'
+import SaveWarning from './SaveWarning'
 import styles from './ComingSoon.module.css'
 
 function ComingSoon() {
   const { roomId } = useParams()
+  const { canSave } = useGameProgress()
   const room = rooms.find((item) => item.id === roomId)
 
   return (
@@ -14,6 +17,8 @@ function ComingSoon() {
             <span className={styles.comingSoonLabel}>Coming soon</span>
 
             <h1>{room.title} is coming soon!</h1>
+
+            <SaveWarning canSave={canSave} />
 
             <img className={styles.comingSoonImage} src={room.image} alt="" />
 

@@ -2,9 +2,10 @@ import { Link } from 'react-router'
 import './RoomsPage.css'
 import rooms from '../data/rooms.js'
 import { useGameProgress } from '../progress/useGameProgress'
+import SaveWarning from '../components/SaveWarning'
 
 function RoomsPage() {
-  const { isRoomUnlocked, isSolved } = useGameProgress()
+  const { canSave, isRoomUnlocked, isSolved } = useGameProgress()
   const upNextRoom = rooms.find(
     (room) => isRoomUnlocked(room.id) && !(room.exit && isSolved(room.exit)),
   )
@@ -12,6 +13,7 @@ function RoomsPage() {
   return (
     <main className="rooms-grid-container">
       <h1>Select a Room</h1>
+      <SaveWarning canSave={canSave} />
       <div className="rooms-grid">
         {rooms.map((room, index) => {
           const unlocked = isRoomUnlocked(room.id)

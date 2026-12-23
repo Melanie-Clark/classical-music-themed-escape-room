@@ -93,7 +93,9 @@ describe('saveSolvedPuzzleIds', () => {
   it('saves a versioned list under the progress key', () => {
     const storage = createStorage(undefined)
 
-    saveSolvedPuzzleIds(['key-signature', 'piano-scales'], storage)
+    expect(
+      saveSolvedPuzzleIds(['key-signature', 'piano-scales'], storage),
+    ).toBe(true)
 
     expect(JSON.parse(storage.getStored())).toEqual({
       version: PROGRESS_VERSION,
@@ -118,13 +120,13 @@ describe('saveSolvedPuzzleIds', () => {
     expect(loadSolvedPuzzleIds(storage)).toEqual([])
   })
 
-  it('does not throw when writing storage fails', () => {
+  it('returns false when writing storage fails', () => {
     const storage = {
       setItem() {
         throw new Error('Storage is full')
       },
     }
 
-    expect(() => saveSolvedPuzzleIds(['key-signature'], storage)).not.toThrow()
+    expect(saveSolvedPuzzleIds(['key-signature'], storage)).toBe(false)
   })
 })

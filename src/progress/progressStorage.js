@@ -44,7 +44,9 @@ export function saveSolvedPuzzleIds(solvedPuzzleIds, storage) {
         solvedPuzzleIds,
       }),
     )
+    return true
   } catch {
     // The game keeps working in memory if storage is blocked or full.
+    return false
   }
 }
