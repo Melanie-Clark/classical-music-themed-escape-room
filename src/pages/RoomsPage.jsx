@@ -36,15 +36,15 @@ function RoomsPage() {
               <p id={`${room.id}-description`}>{room.description}</p>
               {!unlocked ? (
                 <span className="enter-room-btn">
-                  <span aria-hidden="true">🔒</span> Locked
+                  Locked <span aria-hidden="true">🔒</span>
                 </span>
               ) : escaped ? (
                 <span className="enter-room-btn">
-                  <span aria-hidden="true">✔️</span> Escaped
+                  Escaped <span aria-hidden="true">✅</span>
                 </span>
               ) : (
                 <span className="enter-room-btn">
-                  Enter <span aria-hidden="true">➡️</span>
+                  Enter <span aria-hidden="true">➔</span>
                 </span>
               )}
             </>
@@ -67,7 +67,12 @@ function RoomsPage() {
               {cardContent}
             </Link>
           ) : (
-            <div className="room-card room-card-locked" key={room.id} role="group" aria-label={`${room.title}, Locked`}>
+            <div
+              className="room-card room-card-locked"
+              key={room.id}
+              role="group"
+              aria-label={`${room.title}, Locked`}
+            >
               {cardContent}
             </div>
           )
