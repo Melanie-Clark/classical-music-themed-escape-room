@@ -12,7 +12,7 @@ describe('SaveWarning', () => {
 
     expect(markup).toContain('role="status"')
     expect(markup).toContain(
-      "Your progress can&#x27;t be saved in this browser, so it will be lost when you close this tab.",
+      'Your progress can&#x27;t be saved in this browser, so it will be lost when you close this tab.',
     )
   })
 })
