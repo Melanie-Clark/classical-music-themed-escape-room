@@ -6,9 +6,10 @@ import GameProgressContext from './useGameProgress'
 
 function GameProgressProvider({ children }) {
   const [solvedPuzzleIds, setSolvedPuzzleIds] = useState(loadSolvedPuzzleIds)
+  const [canSave, setCanSave] = useState(true)
 
   useEffect(() => {
-    saveSolvedPuzzleIds(solvedPuzzleIds)
+    setCanSave(saveSolvedPuzzleIds(solvedPuzzleIds))
   }, [solvedPuzzleIds])
 
   const solve = useCallback((puzzleId) => {
@@ -35,8 +36,8 @@ function GameProgressProvider({ children }) {
       return isRoomUnlockedInCore(rooms, roomId, solvedPuzzleIds)
     }
 
-    return { isRoomUnlocked, isSolved, solve, reset }
-  }, [solvedPuzzleIds, solve, reset])
+    return { canSave, isRoomUnlocked, isSolved, solve, reset }
+  }, [canSave, solvedPuzzleIds, solve, reset])
 
   return (
     <GameProgressContext.Provider value={value}>
